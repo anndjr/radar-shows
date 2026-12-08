@@ -1,138 +1,40 @@
 {
-  "gerado_em": "2026-12-08T00:15:05",
-  "total_brutos": 460,
-  "total_aprovados": 187,
-  "total_novos": 4,
+  "gerado_em": "2026-12-08T07:00:36",
+  "total_brutos": 358,
+  "total_aprovados": 182,
+  "total_novos": 1,
   "oportunidades": [
     {
-      "fonte": "pncp_search",
-      "id_externo": "46482865000132-1-000413/2026",
-      "titulo": "Edital de Chamamento Público nº 90/2026",
-      "objeto": "Credenciamento de músicos, grupos musicais e DJs.",
-      "orgao": "MUNICIPIO DE ILHABELA",
-      "cnpj_orgao": "46482865000132",
-      "municipio": "Ilhabela",
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/3554805/2026-12-07/f2ebb26bf990672054490a874a36231d4eaa2e7a.txt",
+      "titulo": "DOM Tremembé/SP 2026-12-07",
+      "objeto": "VEREADOR RENATO VARGAS”  \n(Lei Municipal nº 3.452 de 16 de outubro de 2009)  \n\nCNPJ 46.638.714/0001-20  \n\nRua 7 de Setembro, 701 – Centro – Tremembé/SP – CEP 12120-017  \n\nwww.tremembe.sp.gov.br | Tel. (12) 3607-1000 | tremembe@tremembe.sp.gov.br \n\nPROCESSO INTERNO Nº 6123/2026 \n\nOBJETO: CONTRATAÇÃO DE APRESENTAÇÃO ARTÍSTICA, QUALIFICADA COMO SHOW MUSICAL, \n\nDENOMINADA “O SHOW DA LUNA”, PARA INTEGRAR A PROGRAMAÇÃO DO EVENTO TURÍSTICO “NATAL \n\nILUMINADO 2026”, A SER REALIZADO NO DIA 10 DE DEZEMBRO DE 2026, DAS 21H ÀS 22H. \n\n \n\nDESPACHO DE AUTORIZAÇÃO \n\n \n\n De acordo. \n\n \n\nConsiderando a documentação e as informações constantes dos autos, e com fundamento no art. 74, \n\ninciso II, da Lei Federal",
+      "orgao": "Tremembé",
+      "cnpj_orgao": "",
+      "municipio": "Tremembé",
       "uf": "SP",
-      "modalidade": "Credenciamento",
+      "modalidade": "",
       "amparo_legal": "",
       "valor_estimado": null,
-      "data_publicacao": "2026-12-07T14:04:05.794939626",
+      "data_publicacao": "2026-12-07",
       "data_abertura": "",
-      "data_limite": "2029-12-07T23:59",
-      "link": "https://pncp.gov.br/compras/46482865000132/2026/413",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/3554805/2026-12-07/f2ebb26bf990672054490a874a36231d4eaa2e7a.pdf",
       "link_origem": "",
-      "score": 33,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
-        "B": [],
-        "C": [
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "e6d5e0a68c14ebeb"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "42774281000180-1-000064/2026",
-      "titulo": "Credenciamento PL-18/2026",
-      "objeto": "O PROGRAMA CIDADE ATIVA, CRIADO POR MEIO DA LEI MUNICIPAL Nº. 911/2017 E REGULAMENTADO PELO DECRETO MUNICIPAL NO 1982/2021, VISA PRINCIPALMENTE INCENTIVAR E FACILITAR A CONTRATAÇÃO DE ARTISTAS E ENTIDADES CULTURAIS LAPENSES, PARA EVENTOS CULTURAIS E ARTÍSTICOS DE NOSSO MUNICÍPIO, COM O INTUITO DE VALORIZAR E FOMENTAR A CULTURA LOCAL.",
-      "orgao": "MUNICIPIO DE SAO JOSE DA LAPA",
-      "cnpj_orgao": "42774281000180",
-      "municipio": "São José da Lapa",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 225502.68,
-      "data_publicacao": "2026-12-07T09:12:52",
-      "data_abertura": "2026-04-09T09:00:00",
-      "data_limite": "2026-04-09T09:05:00",
-      "link": "https://pncp.gov.br/app/editais/42774281000180/1/000064/2026",
-      "link_origem": "",
-      "score": 16,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
-        ],
-        "B": [
-          "\\bevento(s)? (cultural|culturais|festivo|festivos)\\b"
-        ],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "65df1705954ffbd0"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "00508903000188-1-002397/2026",
-      "titulo": "Dispensa 74/2026",
-      "objeto": "Contratação de empresa(s) especializada(s) para a prestação de serviços de apresentação artística musical ao vivo por banda e de ornamentação do Espaço Pontes de Miranda com objetos decorativos natalinos, mediante execução de projeto decorativo, a ser submetido pela contratada e aprovado pela Administração.",
-      "orgao": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
-      "cnpj_orgao": "00508903000188",
-      "municipio": "Brasília",
-      "uf": "DF",
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-      "valor_estimado": 39250.0,
-      "data_publicacao": "2026-12-05T10:37:01",
-      "data_abertura": "2026-12-07T08:00:00",
-      "data_limite": "2026-12-10T08:00:00",
-      "link": "https://pncp.gov.br/app/editais/00508903000188/1/002397/2026",
-      "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09002706000742026",
       "score": 24,
-      "categoria": "DISPENSA",
+      "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": false,
       "hits": {
         "A": [
           "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
-          "\\bservico(s)? de apresentac(ao|oes) (artistica|musical)"
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b"
         ],
         "B": [],
         "C": [],
         "NEG": []
       },
-      "trecho": "",
-      "uid": "ab76d54dfdec6b9e"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "15024029000180-1-000125/2026",
-      "titulo": "Aviso de Contratação Direta nº 64/2026",
-      "objeto": "[LICITANET] - CONTRATAÇÃO DE SERVIÇOS DE CONFECÇÃO PARA AQUISIÇÃO DE FIGURINOS DESTINADOS À REALIZAÇÃO DE APRESENTAÇÕES ARTÍSTICAS E CULTURAIS, VISANDO ATENDER ÀS ATIVIDADES DESENVOLVIDAS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA, ESPORTE E LAZER.",
-      "orgao": "MUNICIPIO DE SAO JOSE DOS QUATRO MARCOS",
-      "cnpj_orgao": "15024029000180",
-      "municipio": "São José dos Quatro Marcos",
-      "uf": "MT",
-      "modalidade": "Dispensa",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-07T08:58:15.041895776",
-      "data_abertura": "",
-      "data_limite": "2026-12-10T08:00",
-      "link": "https://pncp.gov.br/compras/15024029000180/2026/125",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "OUTRO_ARTISTICO",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "0501ec1059ced486"
+      "trecho": "VEREADOR RENATO VARGAS”  \n(Lei Municipal nº 3.452 de 16 de outubro de 2009)  \n\nCNPJ 46.638.714/0001-20  \n\nRua 7 de Setembro, 701 – Centro – Tremembé/SP – CEP 12120-017  \n\nwww.tremembe.sp.gov.br | Tel. (12) 3607-1000 | tremembe@tremembe.sp.gov.br \n\nPROCESSO INTERNO Nº 6123/2026 \n\nOBJETO: CONTRATAÇÃO DE APRESENTAÇÃO ARTÍSTICA, QUALIFICADA COMO SHOW MUSICAL, \n\nDENOMINADA “O SHOW DA LUNA”, PARA INTEGRAR A PROGRAMAÇÃO DO EVENTO TURÍSTICO “NATAL \n\nILUMINADO 2026”, A SER REALIZADO NO DIA 10 DE DEZEMBRO DE 2026, DAS 21H ÀS 22H. \n\n \n\nDESPACHO DE AUTORIZAÇÃO \n\n \n\n De acordo. \n\n \n\nConsiderando a documentação e as informações constantes dos autos, e com fundamento no art. 74, \n\ninciso II, da Lei Federal",
+      "uid": "4f1b5c3d095c8d66"
     }
   ]
 }
