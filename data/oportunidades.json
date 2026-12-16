@@ -1,232 +1,41 @@
 {
-  "gerado_em": "2026-12-16T04:54:48",
-  "total_brutos": 1267,
-  "total_aprovados": 239,
-  "total_novos": 7,
+  "gerado_em": "2026-12-16T09:27:33",
+  "total_brutos": 1209,
+  "total_aprovados": 266,
+  "total_novos": 1,
   "oportunidades": [
     {
-      "fonte": "pncp",
-      "id_externo": "08079774000161-1-000136/2026",
-      "titulo": "Credenciamento 4/2026",
-      "objeto": "Viabilização da execução do Edital de Premiação da Política Nacional Aldir Blanc de Fomento à Cultura – PNAB (Ciclo 2), em conformidade com as diretrizes estabelecidas pela Lei Federal nº 14.399, de 8 de julho de 2022, que institui a Política Nacional Aldir Blanc de Fomento à Cultura.",
-      "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
-      "cnpj_orgao": "08079774000161",
-      "municipio": "São Paulo do Potengi",
-      "uf": "RN",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 7880.0,
-      "data_publicacao": "2026-12-15T12:46:50",
-      "data_abertura": "2026-11-03T07:00:00",
-      "data_limite": "2026-11-09T11:00:00",
-      "link": "https://pncp.gov.br/app/editais/08079774000161/1/000136/2026",
-      "link_origem": "",
-      "score": 27,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [],
-        "B": [],
-        "C": [
-          "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
-          "\\baldir blanc\\b",
-          "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "ff480faeb0bd823f"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "18298174000148-1-000105/2026",
-      "titulo": "Credenciamento 20/2026",
-      "objeto": "Credenciamento de pessoas físicas e jurídicas para prestação de serviços de apresentações musicais por artistas solo, duplas, trios, grupos musicais e DJs, bem como serviços de locução de palco, para atendimento aos eventos promovidos pelo Município de Córrego Danta/MG, por intermédio da Secretaria Municipal de Artes, Lazer, Desportos e Cultura",
-      "orgao": "MUNICIPIO DE CORREGO DANTA",
-      "cnpj_orgao": "18298174000148",
-      "municipio": "Córrego Danta",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 184000.0,
-      "data_publicacao": "2026-12-15T14:01:57",
-      "data_abertura": "2026-11-26T08:00:00",
-      "data_limite": "2026-11-26T08:00:00",
-      "link": "https://pncp.gov.br/app/editais/18298174000148/1/000105/2026",
-      "link_origem": "www.corregodanta.mg.gov.br",
-      "score": 24,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "c660fa61acced2f6"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "03579836000180-1-000082/2026",
-      "titulo": "Credenciamento 101/2026",
-      "objeto": "CONTRATAÇÃO DE PESSOAS JURÍDICAS NA CONDIÇÃO DE ARTISTAS E/OU BANDAS MUSICAIS DE PEQUENO E MÉDIO PARA A REALIZAÇÃO DE SHOWS ARTÍSTICOS E CULTURAIS POR HORA DE APRESENTAÇÃO PARA ACOMPANHAMENTO DAS AÇÕES E EVENTOS PELA SECRETARIA ASSISTENCIA SOCIAL",
-      "orgao": "MUNICIPIO DE ALTO ARAGUAIA",
-      "cnpj_orgao": "03579836000180",
-      "municipio": "Alto Araguaia",
-      "uf": "MT",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 65000.0,
-      "data_publicacao": "2026-12-15T15:30:50",
-      "data_abertura": "2026-12-16T08:00:00",
-      "data_limite": "2026-12-16T08:00:00",
-      "link": "https://pncp.gov.br/app/editais/03579836000180/1/000082/2026",
-      "link_origem": "https://www.gp.srv.br/transparencia_altoaraguaia/servlet/licitacoes_v2?1",
-      "score": 24,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
-          "\\bbanda(s)? (musical|musicais|de baile|sertaneja|sertanejas)\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "ce78f66c3168094b"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "03579836000180-1-000082/2026",
-      "titulo": "Edital de Chamamento Público nº 101/2026",
-      "objeto": "CONTRATAÇÃO DE PESSOAS JURÍDICAS NA CONDIÇÃO DE ARTISTAS E/OU BANDAS MUSICAIS DE PEQUENO E MÉDIO PARA A REALIZAÇÃO DE SHOWS ARTÍSTICOS E CULTURAIS POR HORA DE APRESENTAÇÃO PARA ACOMPANHAMENTO DAS AÇÕES E EVENTOS PELA SECRETARIA ASSISTENCIA SOCIAL",
-      "orgao": "MUNICIPIO DE ALTO ARAGUAIA",
-      "cnpj_orgao": "03579836000180",
-      "municipio": "Alto Araguaia",
-      "uf": "MT",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-15T15:30:50.648797185",
-      "data_abertura": "",
-      "data_limite": "2026-12-16T08:00",
-      "link": "https://pncp.gov.br/compras/03579836000180/2026/82",
-      "link_origem": "",
-      "score": 24,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
-          "\\bbanda(s)? (musical|musicais|de baile|sertaneja|sertanejas)\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "f44823032ae510c0"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "45358249000101-1-001295/2026",
-      "titulo": "Credenciamento 876/2026",
-      "objeto": "Contratação do proponente 52.783.536 JOANA BARBOSA , para apresentação do projeto Batalha da Alcateia, autoral, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, a ser realizada para o evento “Circuito Rap na Estação convida: Não Deixe o Samba Morrer”, que acontecerá na Pista de Skate do Santa Felícia, no dia 20/12/2026, das 16h às 21h. Emenda Parlamentar 49 da Vereadora Raquel Auxiliadora - Protocolo 9352/25 - R$ 6.000,00. Dados Bancários: Banco: Banco do Brasil. Agência: 0295-x Conta: 114.888-5 (Código 525)",
-      "orgao": "MUNICIPIO DE SAO CARLOS",
-      "cnpj_orgao": "45358249000101",
-      "municipio": "São Carlos",
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/3507753/2026-12-14/45a647734643e73fc0e795599a958a030331b738.txt",
+      "titulo": "DOM Brejo Alegre/SP 2026-12-14",
+      "objeto": "Proponente Projeto Cultural Valor Vigência Assinatura \n\nLourivaldo Crescencio de \nSouza \n\nShow de viola R$ 2.000,00 31/07/2027 02/12/2026 \n\nCarlos Alberto Alves da \nSilva \n\nSamba  R$ 2.000,00 31/07/2027 02/12/2026 \n\nLaryssa Ipolito dos \nSantos \n\nShow ao vivo com \nLaryssa Ipolito \n\nR$ 2.000,00 31/07/2027 03/12/2026 \n\nSérgio Gardioli Madureira Show musical sertanejo R$ 2.000,00 31/07/2027 02/12/2026 \n\nJoão Ricardo Mesquita \nBulgaron \n\nPequenos artistas – \noficina de pintura em tela \n\nR$ 10.000,00 31/07/2027 14/12/2026 \n\nOficina de Gênios Ltda. Férias Viva: Cultura em \nmovimento \n\nR$ 10.000,00 31/07/2027 11/12/2026 \n\n52.112.726 Gabriel \nEduardo Franchini \n\nDa Ideia ao Projeto  R$ 1.966,23 31/07/2027",
+      "orgao": "Brejo Alegre",
+      "cnpj_orgao": "",
+      "municipio": "Brejo Alegre",
       "uf": "SP",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 6000.0,
-      "data_publicacao": "2026-12-15T09:44:07",
-      "data_abertura": "2026-12-15T09:43:00",
-      "data_limite": "2026-12-15T09:43:00",
-      "link": "https://pncp.gov.br/app/editais/45358249000101/1/001295/2026",
-      "link_origem": "",
-      "score": 21,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b"
-        ],
-        "B": [],
-        "C": [
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "2d7dfd50ada76117"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "17914128000163-1-000155/2026",
-      "titulo": "Credenciamento 27/2026",
-      "objeto": "CREDENCIAMENTO BANDAS",
-      "orgao": "MUNICIPIO DE JACUTINGA",
-      "cnpj_orgao": "17914128000163",
-      "municipio": "Jacutinga",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 612500.0,
-      "data_publicacao": "2026-12-15T16:28:32",
-      "data_abertura": "2026-12-16T08:00:00",
-      "data_limite": "2026-12-30T08:59:00",
-      "link": "https://pncp.gov.br/app/editais/17914128000163/1/000155/2026",
-      "link_origem": "https://www.jacutinga.mg.gov.br/?pag=T1RjPU9EZz1PVFU9T0dVPU9HST1PVEE9T0dFPU9HRT0=&idmenu=286",
-      "score": 12,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "ba8211d45ab76b2f"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "17914128000163-1-000155/2026",
-      "titulo": "Edital de Chamamento Público nº 27/2026",
-      "objeto": "CREDENCIAMENTO BANDAS",
-      "orgao": "MUNICIPIO DE JACUTINGA",
-      "cnpj_orgao": "17914128000163",
-      "municipio": "Jacutinga",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
+      "modalidade": "",
       "amparo_legal": "",
       "valor_estimado": null,
-      "data_publicacao": "2026-12-15T16:28:32.796377367",
+      "data_publicacao": "2026-12-14",
       "data_abertura": "",
-      "data_limite": "2026-12-30T08:59",
-      "link": "https://pncp.gov.br/compras/17914128000163/2026/155",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/3507753/2026-12-14/45a647734643e73fc0e795599a958a030331b738.pdf",
       "link_origem": "",
-      "score": 12,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
+      "score": 42,
+      "categoria": "OUTRO_ARTISTICO",
+      "genero_alvo": true,
       "hits": {
         "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bshow(s)?\\b.{0,40}\\b(sertanej|forro|pagode|gospel|axe|piseiro|arrocha)",
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
         ],
         "B": [],
         "C": [],
         "NEG": []
       },
-      "trecho": "",
-      "uid": "9914117faf917e39"
+      "trecho": "Proponente Projeto Cultural Valor Vigência Assinatura \n\nLourivaldo Crescencio de \nSouza \n\nShow de viola R$ 2.000,00 31/07/2027 02/12/2026 \n\nCarlos Alberto Alves da \nSilva \n\nSamba  R$ 2.000,00 31/07/2027 02/12/2026 \n\nLaryssa Ipolito dos \nSantos \n\nShow ao vivo com \nLaryssa Ipolito \n\nR$ 2.000,00 31/07/2027 03/12/2026 \n\nSérgio Gardioli Madureira Show musical sertanejo R$ 2.000,00 31/07/2027 02/12/2026 \n\nJoão Ricardo Mesquita \nBulgaron \n\nPequenos artistas – \noficina de pintura em tela \n\nR$ 10.000,00 31/07/2027 14/12/2026 \n\nOficina de Gênios Ltda. Férias Viva: Cultura em \nmovimento \n\nR$ 10.000,00 31/07/2027 11/12/2026 \n\n52.112.726 Gabriel \nEduardo Franchini \n\nDa Ideia ao Projeto  R$ 1.966,23 31/07/2027",
+      "uid": "304a665be624cada"
     }
   ]
 }
