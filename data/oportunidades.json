@@ -1,109 +1,232 @@
 {
-  "gerado_em": "2026-12-15T15:18:36",
-  "total_brutos": 1291,
-  "total_aprovados": 267,
-  "total_novos": 3,
+  "gerado_em": "2026-12-16T04:54:48",
+  "total_brutos": 1267,
+  "total_aprovados": 239,
+  "total_novos": 7,
   "oportunidades": [
     {
-      "fonte": "pncp_search",
-      "id_externo": "18178962000109-1-000122/2026",
-      "titulo": "Edital de Chamamento Público nº 17/2026",
-      "objeto": "Credenciamento de artistas musicais, cantores, duplas, bandas e grupos musicais, pessoas físicas ou jurídicas, para futura e eventual contratação de\r\napresentações presenciais em eventos realizados, promovidos ou apoiados pelo Município de Ibitiúra de Minas, conforme as categorias, especificações e condições deste instrumento, no recinto da Praça de Alimentação do município de Ibitiúra de Minas/MG. ***** VALOR TOTAL ESTIMADO DA COMPRA - 46.200,00 *****",
-      "orgao": "MUNICIPIO DE IBITIURA DE MINAS",
-      "cnpj_orgao": "18178962000109",
-      "municipio": "Ibitiúra de Minas",
-      "uf": "MG",
+      "fonte": "pncp",
+      "id_externo": "08079774000161-1-000136/2026",
+      "titulo": "Credenciamento 4/2026",
+      "objeto": "Viabilização da execução do Edital de Premiação da Política Nacional Aldir Blanc de Fomento à Cultura – PNAB (Ciclo 2), em conformidade com as diretrizes estabelecidas pela Lei Federal nº 14.399, de 8 de julho de 2022, que institui a Política Nacional Aldir Blanc de Fomento à Cultura.",
+      "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+      "cnpj_orgao": "08079774000161",
+      "municipio": "São Paulo do Potengi",
+      "uf": "RN",
       "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-15T08:08:52.899481066",
-      "data_abertura": "",
-      "data_limite": "2027-12-03T08:08:25",
-      "link": "https://pncp.gov.br/compras/18178962000109/2026/122",
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 7880.0,
+      "data_publicacao": "2026-12-15T12:46:50",
+      "data_abertura": "2026-11-03T07:00:00",
+      "data_limite": "2026-11-09T11:00:00",
+      "link": "https://pncp.gov.br/app/editais/08079774000161/1/000136/2026",
       "link_origem": "",
-      "score": 23,
+      "score": 27,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
-        "A": [
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
+        "A": [],
         "B": [],
         "C": [
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
+          "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
+          "\\baldir blanc\\b",
+          "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b"
         ],
-        "NEG": [
-          "\\balimenta(cao|coes)\\b|\\bbuffet\\b|\\bcoffee break\\b|\\bagua mineral\\b|\\bmarmita\\b"
-        ]
+        "NEG": []
       },
       "trecho": "",
-      "uid": "3257cd9d3fba4da3"
+      "uid": "ff480faeb0bd823f"
     },
     {
       "fonte": "pncp",
-      "id_externo": "18178962000109-1-000122/2026",
-      "titulo": "Credenciamento 17/2026",
-      "objeto": "Credenciamento de artistas musicais, cantores, duplas, bandas e grupos musicais, pessoas físicas ou jurídicas, para futura e eventual contratação de\r\napresentações presenciais em eventos realizados, promovidos ou apoiados pelo Município de Ibitiúra de Minas, conforme as categorias, especificações e condições deste instrumento, no recinto da Praça de Alimentação do município de Ibitiúra de Minas/MG. ***** VALOR TOTAL ESTIMADO DA COMPRA - 46.200,00 *****",
-      "orgao": "MUNICIPIO DE IBITIURA DE MINAS",
-      "cnpj_orgao": "18178962000109",
-      "municipio": "Ibitiúra de Minas",
+      "id_externo": "18298174000148-1-000105/2026",
+      "titulo": "Credenciamento 20/2026",
+      "objeto": "Credenciamento de pessoas físicas e jurídicas para prestação de serviços de apresentações musicais por artistas solo, duplas, trios, grupos musicais e DJs, bem como serviços de locução de palco, para atendimento aos eventos promovidos pelo Município de Córrego Danta/MG, por intermédio da Secretaria Municipal de Artes, Lazer, Desportos e Cultura",
+      "orgao": "MUNICIPIO DE CORREGO DANTA",
+      "cnpj_orgao": "18298174000148",
+      "municipio": "Córrego Danta",
       "uf": "MG",
       "modalidade": "Credenciamento",
       "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 46200.0,
-      "data_publicacao": "2026-12-15T08:08:52",
-      "data_abertura": "2026-12-03T08:08:25",
-      "data_limite": "2027-12-03T08:08:25",
-      "link": "https://pncp.gov.br/app/editais/18178962000109/1/000122/2026",
-      "link_origem": "https://imaq.diretriz.net",
-      "score": 14,
+      "valor_estimado": 184000.0,
+      "data_publicacao": "2026-12-15T14:01:57",
+      "data_abertura": "2026-11-26T08:00:00",
+      "data_limite": "2026-11-26T08:00:00",
+      "link": "https://pncp.gov.br/app/editais/18298174000148/1/000105/2026",
+      "link_origem": "www.corregodanta.mg.gov.br",
+      "score": 24,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
         "A": [
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": [
-          "\\balimenta(cao|coes)\\b|\\bbuffet\\b|\\bcoffee break\\b|\\bagua mineral\\b|\\bmarmita\\b"
-        ]
-      },
-      "trecho": "",
-      "uid": "bbb39d6d856868d5"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "11433190000157-1-000091/2026",
-      "titulo": "Aviso de Contratação Direta nº 94/2026",
-      "objeto": "CPM - Contratação de Serviços de Recreação Infantil e Apresentação Artística – EVENTOS DE VOLTA ÀS AULAS 2027",
-      "orgao": "POLICIA MILITAR",
-      "cnpj_orgao": "11433190000157",
-      "municipio": "Recife",
-      "uf": "PE",
-      "modalidade": "Dispensa",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-15T11:51:44.270540756",
-      "data_abertura": "",
-      "data_limite": "2026-12-18T13:00",
-      "link": "https://pncp.gov.br/compras/11433190000157/2026/91",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "OUTRO_ARTISTICO",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b"
         ],
         "B": [],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "2fe12038da3c65d3"
+      "uid": "c660fa61acced2f6"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "03579836000180-1-000082/2026",
+      "titulo": "Credenciamento 101/2026",
+      "objeto": "CONTRATAÇÃO DE PESSOAS JURÍDICAS NA CONDIÇÃO DE ARTISTAS E/OU BANDAS MUSICAIS DE PEQUENO E MÉDIO PARA A REALIZAÇÃO DE SHOWS ARTÍSTICOS E CULTURAIS POR HORA DE APRESENTAÇÃO PARA ACOMPANHAMENTO DAS AÇÕES E EVENTOS PELA SECRETARIA ASSISTENCIA SOCIAL",
+      "orgao": "MUNICIPIO DE ALTO ARAGUAIA",
+      "cnpj_orgao": "03579836000180",
+      "municipio": "Alto Araguaia",
+      "uf": "MT",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 65000.0,
+      "data_publicacao": "2026-12-15T15:30:50",
+      "data_abertura": "2026-12-16T08:00:00",
+      "data_limite": "2026-12-16T08:00:00",
+      "link": "https://pncp.gov.br/app/editais/03579836000180/1/000082/2026",
+      "link_origem": "https://www.gp.srv.br/transparencia_altoaraguaia/servlet/licitacoes_v2?1",
+      "score": 24,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bbanda(s)? (musical|musicais|de baile|sertaneja|sertanejas)\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ce78f66c3168094b"
+    },
+    {
+      "fonte": "pncp_search",
+      "id_externo": "03579836000180-1-000082/2026",
+      "titulo": "Edital de Chamamento Público nº 101/2026",
+      "objeto": "CONTRATAÇÃO DE PESSOAS JURÍDICAS NA CONDIÇÃO DE ARTISTAS E/OU BANDAS MUSICAIS DE PEQUENO E MÉDIO PARA A REALIZAÇÃO DE SHOWS ARTÍSTICOS E CULTURAIS POR HORA DE APRESENTAÇÃO PARA ACOMPANHAMENTO DAS AÇÕES E EVENTOS PELA SECRETARIA ASSISTENCIA SOCIAL",
+      "orgao": "MUNICIPIO DE ALTO ARAGUAIA",
+      "cnpj_orgao": "03579836000180",
+      "municipio": "Alto Araguaia",
+      "uf": "MT",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-15T15:30:50.648797185",
+      "data_abertura": "",
+      "data_limite": "2026-12-16T08:00",
+      "link": "https://pncp.gov.br/compras/03579836000180/2026/82",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bbanda(s)? (musical|musicais|de baile|sertaneja|sertanejas)\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "f44823032ae510c0"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "45358249000101-1-001295/2026",
+      "titulo": "Credenciamento 876/2026",
+      "objeto": "Contratação do proponente 52.783.536 JOANA BARBOSA , para apresentação do projeto Batalha da Alcateia, autoral, selecionado e classificado no Edital do Chamamento Público 01/2025, para seleção de artistas, duplas e trios, e grupos artísticos, a ser realizada para o evento “Circuito Rap na Estação convida: Não Deixe o Samba Morrer”, que acontecerá na Pista de Skate do Santa Felícia, no dia 20/12/2026, das 16h às 21h. Emenda Parlamentar 49 da Vereadora Raquel Auxiliadora - Protocolo 9352/25 - R$ 6.000,00. Dados Bancários: Banco: Banco do Brasil. Agência: 0295-x Conta: 114.888-5 (Código 525)",
+      "orgao": "MUNICIPIO DE SAO CARLOS",
+      "cnpj_orgao": "45358249000101",
+      "municipio": "São Carlos",
+      "uf": "SP",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-15T09:44:07",
+      "data_abertura": "2026-12-15T09:43:00",
+      "data_limite": "2026-12-15T09:43:00",
+      "link": "https://pncp.gov.br/app/editais/45358249000101/1/001295/2026",
+      "link_origem": "",
+      "score": 21,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b"
+        ],
+        "B": [],
+        "C": [
+          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
+        ],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "2d7dfd50ada76117"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "17914128000163-1-000155/2026",
+      "titulo": "Credenciamento 27/2026",
+      "objeto": "CREDENCIAMENTO BANDAS",
+      "orgao": "MUNICIPIO DE JACUTINGA",
+      "cnpj_orgao": "17914128000163",
+      "municipio": "Jacutinga",
+      "uf": "MG",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 612500.0,
+      "data_publicacao": "2026-12-15T16:28:32",
+      "data_abertura": "2026-12-16T08:00:00",
+      "data_limite": "2026-12-30T08:59:00",
+      "link": "https://pncp.gov.br/app/editais/17914128000163/1/000155/2026",
+      "link_origem": "https://www.jacutinga.mg.gov.br/?pag=T1RjPU9EZz1PVFU9T0dVPU9HST1PVEE9T0dFPU9HRT0=&idmenu=286",
+      "score": 12,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ba8211d45ab76b2f"
+    },
+    {
+      "fonte": "pncp_search",
+      "id_externo": "17914128000163-1-000155/2026",
+      "titulo": "Edital de Chamamento Público nº 27/2026",
+      "objeto": "CREDENCIAMENTO BANDAS",
+      "orgao": "MUNICIPIO DE JACUTINGA",
+      "cnpj_orgao": "17914128000163",
+      "municipio": "Jacutinga",
+      "uf": "MG",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-15T16:28:32.796377367",
+      "data_abertura": "",
+      "data_limite": "2026-12-30T08:59",
+      "link": "https://pncp.gov.br/compras/17914128000163/2026/155",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "9914117faf917e39"
     }
   ]
 }
