@@ -1,69 +1,31 @@
 {
-  "gerado_em": "2026-12-22T17:48:18",
-  "total_brutos": 1323,
-  "total_aprovados": 191,
-  "total_novos": 4,
+  "gerado_em": "2026-12-23T01:06:44",
+  "total_brutos": 974,
+  "total_aprovados": 160,
+  "total_novos": 2,
   "oportunidades": [
     {
-      "fonte": "pncp_search",
-      "id_externo": "33255043000177-1-000018/2026",
-      "titulo": "Edital de Chamamento Público nº 012/2026",
-      "objeto": "[LICITANET] - CREDENCIAMENTO DE ARTISTAS, GRUPOS E COLETIVOS CULTURAIS LOCAIS (PESSOAS FÍSICAS, MEI E PESSOAS JURÍDICAS) PARA A REALIZAÇÃO DE APRESENTAÇÕES ARTÍSTICO-MUSICAIS NO MUNICÍPIO DE COMBINADO – TO, COM RECURSOS DA POLÍTICA NACIONAL ALDIR BLANC DE FOMENTO À CULTURA – PNAB (LEI Nº 14.399/2022), META 1, ATIVIDADE 1.2.1 – EDITAL RIQUEZAS CULTURAIS, DO PLANO DE AÇÃO PNAB Nº 30882120250002-026733.",
-      "orgao": "MUNICIPIO DE COMBINADO",
-      "cnpj_orgao": "33255043000177",
-      "municipio": "Combinado",
-      "uf": "TO",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-22T12:31:21.967076673",
-      "data_abertura": "",
-      "data_limite": "2027-12-22T23:59:59",
-      "link": "https://pncp.gov.br/compras/33255043000177/2026/18",
-      "link_origem": "",
-      "score": 48,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
-        "B": [],
-        "C": [
-          "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
-          "\\baldir blanc\\b",
-          "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b",
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "aedb211040ffed67"
-    },
-    {
       "fonte": "pncp",
-      "id_externo": "33255043000177-1-000018/2026",
-      "titulo": "Credenciamento 012/2026",
-      "objeto": "[LICITANET] - CREDENCIAMENTO DE ARTISTAS, GRUPOS E COLETIVOS CULTURAIS LOCAIS (PESSOAS FÍSICAS, MEI E PESSOAS JURÍDICAS) PARA A REALIZAÇÃO DE APRESENTAÇÕES ARTÍSTICO-MUSICAIS NO MUNICÍPIO DE COMBINADO – TO, COM RECURSOS DA POLÍTICA NACIONAL ALDIR BLANC DE FOMENTO À CULTURA – PNAB (LEI Nº 14.399/2022), META 1, ATIVIDADE 1.2.1 – EDITAL RIQUEZAS CULTURAIS, DO PLANO DE AÇÃO PNAB Nº 30882120250002-026733.",
-      "orgao": "MUNICIPIO DE COMBINADO",
-      "cnpj_orgao": "33255043000177",
-      "municipio": "Combinado",
-      "uf": "TO",
+      "id_externo": "31846900000188-1-000026/2026",
+      "titulo": "Credenciamento CRE 11/2026",
+      "objeto": "EDITAL DE SELEÇÃO DE PROJETOS CULTURAIS PARA FIRMAR TERMO DE\nEXECUÇÃO CULTURAL COM RECURSOS DA POLÍTICA NACIONAL ALDIR\nBLANC DE FOMENTO À CULTURA – PNAB (LEI Nº 14.399/2022) – CICLO 2",
+      "orgao": "FUNDACAO CASA DA CULTURA MACEDO MIRANDA",
+      "cnpj_orgao": "31846900000188",
+      "municipio": "Resende",
+      "uf": "RJ",
       "modalidade": "Credenciamento",
       "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 13914.15,
-      "data_publicacao": "2026-12-22T12:31:21",
-      "data_abertura": "2026-12-23T00:00:00",
-      "data_limite": "2027-12-22T23:59:59",
-      "link": "https://pncp.gov.br/app/editais/33255043000177/1/000018/2026",
-      "link_origem": "https://licitanet.com.br/sessao/212010",
-      "score": 39,
+      "valor_estimado": 819430.0,
+      "data_publicacao": "2026-12-22T16:21:58",
+      "data_abertura": "2026-11-09T00:00:00",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/31846900000188/1/000026/2026",
+      "link_origem": "",
+      "score": 27,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
-        "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
+        "A": [],
         "B": [],
         "C": [
           "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
@@ -73,26 +35,26 @@
         "NEG": []
       },
       "trecho": "",
-      "uid": "010c74a7dd23aaec"
+      "uid": "c215962f629e8d00"
     },
     {
-      "fonte": "pncp_search",
+      "fonte": "pncp",
       "id_externo": "13909247000177-1-000213/2026",
-      "titulo": "Edital de Chamamento Público nº 006/2026",
+      "titulo": "Credenciamento 006/2026",
       "objeto": "Credenciamento de artistas com vistas a realizarem apresentações públicas com vistas à realização de apresentações públicas durante as festividades do Réveillon 2027.",
       "orgao": "MUNICIPIO DE REMANSO",
       "cnpj_orgao": "13909247000177",
       "municipio": "Remanso",
       "uf": "BA",
       "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-22T14:36:00.846959499",
-      "data_abertura": "",
-      "data_limite": "2026-12-29T14:00",
-      "link": "https://pncp.gov.br/compras/13909247000177/2026/213",
-      "link_origem": "",
-      "score": 29,
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 12000.0,
+      "data_publicacao": "2026-12-22T14:36:00",
+      "data_abertura": "2026-12-22T08:00:00",
+      "data_limite": "2026-12-29T14:00:00",
+      "link": "https://pncp.gov.br/app/editais/13909247000177/1/000213/2026",
+      "link_origem": "https://imcompras.org/informacoescomplementares.php?cod_processo=3916761",
+      "score": 20,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
@@ -103,44 +65,11 @@
           "\\bfestividade(s)?\\b",
           "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
         ],
-        "C": [
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "5c2f69673fd6b2a5"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "27744184000150-1-000119/2026",
-      "titulo": "Edital nº 000029/2026",
-      "objeto": "Aquisição de Instrumentos musicais, insumos e acessórios, destinados as oficinas de música (Banda Musical, violão, flauta, teclado, bateria e canto coral - musicalização), para proporcionar aos professores e alunos qualidade do desenvolvimento das oficinas, visando atender as necessidades da Secretaria Municipal de Cultura.",
-      "orgao": "MUNICIPIO DE JAGUARE",
-      "cnpj_orgao": "27744184000150",
-      "municipio": "Jaguaré",
-      "uf": "ES",
-      "modalidade": "Pregão - Eletrônico",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-22T13:38:57.651542790",
-      "data_abertura": "",
-      "data_limite": "2027-01-14T08:59",
-      "link": "https://pncp.gov.br/compras/27744184000150/2026/119",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "OFICINA_AULA",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bbanda(s)? (musical|musicais|de baile|sertaneja|sertanejas)\\b"
-        ],
-        "B": [],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "f99c3dae82e069f4"
+      "uid": "f41fa5a559179304"
     }
   ]
 }
