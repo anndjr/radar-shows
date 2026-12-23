@@ -1,27 +1,92 @@
 {
-  "gerado_em": "2026-12-23T01:06:44",
-  "total_brutos": 974,
-  "total_aprovados": 160,
-  "total_novos": 2,
+  "gerado_em": "2026-12-23T17:42:01",
+  "total_brutos": 835,
+  "total_aprovados": 134,
+  "total_novos": 7,
   "oportunidades": [
     {
-      "fonte": "pncp",
-      "id_externo": "31846900000188-1-000026/2026",
-      "titulo": "Credenciamento CRE 11/2026",
-      "objeto": "EDITAL DE SELEÇÃO DE PROJETOS CULTURAIS PARA FIRMAR TERMO DE\nEXECUÇÃO CULTURAL COM RECURSOS DA POLÍTICA NACIONAL ALDIR\nBLANC DE FOMENTO À CULTURA – PNAB (LEI Nº 14.399/2022) – CICLO 2",
-      "orgao": "FUNDACAO CASA DA CULTURA MACEDO MIRANDA",
-      "cnpj_orgao": "31846900000188",
-      "municipio": "Resende",
-      "uf": "RJ",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 819430.0,
-      "data_publicacao": "2026-12-22T16:21:58",
-      "data_abertura": "2026-11-09T00:00:00",
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/4317202/2026-12-22/e2bd2cb0d9a0134d2fcbd4d24c07b58b209bec12.txt",
+      "titulo": "DOM Santa Rosa/RS 2026-12-22",
+      "objeto": "fks44T5O73vTffTLaLcs1RW5Jt1GBgHZRknnA%3D%3D%22%7D&cidade=padrao\n\n\nDiário Oficial do Município\nEdição Nº 1082 - Ordinária\n\nSanta Rosa - Rio Grande do Sul, 22 de Dezembro de 2026\n\n2 / 8\n\nMUNICIPIO DE SANTA ROSA\n\nInexigibilidade de Licitação nº 111/2026.\n\nAutorização do Ordenador de Despesas\n\nContratação do Grupo Resenha A2 para Apresentação de Show Musical, na Programação de Natal de 2026. \nRecursos do edital nº 12/2025 SEDAC - Eventos Culturais Populares. Dispensa de licitação, artigo 74, inciso \nII, da Lei Federal 14.133/2021. Requisição 2263/2026. Processo Digital 97635/2026.\nAUTORIZAÇÃO DO ORDENADOR DE DESPESAS.\n\nDispensa\nAutorização do Ordenador de Despesas\n\nAquisição  de  material  elétrico",
+      "orgao": "Santa Rosa",
+      "cnpj_orgao": "",
+      "municipio": "Santa Rosa",
+      "uf": "RS",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-22",
+      "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/31846900000188/1/000026/2026",
+      "link": "https://data.queridodiario.ok.org.br/4317202/2026-12-22/e2bd2cb0d9a0134d2fcbd4d24c07b58b209bec12.pdf",
       "link_origem": "",
-      "score": 27,
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)"
+        ],
+        "B": [
+          "\\bevento(s)? (cultural|culturais|festivo|festivos)\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "fks44T5O73vTffTLaLcs1RW5Jt1GBgHZRknnA%3D%3D%22%7D&cidade=padrao\n\n\nDiário Oficial do Município\nEdição Nº 1082 - Ordinária\n\nSanta Rosa - Rio Grande do Sul, 22 de Dezembro de 2026\n\n2 / 8\n\nMUNICIPIO DE SANTA ROSA\n\nInexigibilidade de Licitação nº 111/2026.\n\nAutorização do Ordenador de Despesas\n\nContratação do Grupo Resenha A2 para Apresentação de Show Musical, na Programação de Natal de 2026. \nRecursos do edital nº 12/2025 SEDAC - Eventos Culturais Populares. Dispensa de licitação, artigo 74, inciso \nII, da Lei Federal 14.133/2021. Requisição 2263/2026. Processo Digital 97635/2026.\nAUTORIZAÇÃO DO ORDENADOR DE DESPESAS.\n\nDispensa\nAutorização do Ordenador de Despesas\n\nAquisição  de  material  elétrico",
+      "uid": "95e980da9ec44784"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/2704807/2026-12-21/e2bed0cae97c98ecb8f243501fadf73b.txt",
+      "titulo": "DOM Maribondo/AL 2026-12-21",
+      "objeto": "ao disposto no artigo 72, inc.\nVIII,  da  Nova  Lei  de  Licitações,  AUTORIZO e  HOMOLOGO a\nINEXIGIBILIDADE DE LICITAÇÃO 029/2026.\nAUTORIZO a proceder-se à contratação, conforme abaixo descrito:\nOBJETO DA CONTRATAÇÃO: O objeto do presente instrumento é\na  Contratação  do  profissional  do  setor  artístico  FABINHO\nTESTADO para realização de show musical na Festa da Missa do\nVaqueiro, prevista para o dia 27 de dezembro de 2026.\nCONTRATADO:\nFT  SHOWS  LTDA  CNPJ  39.998.900/0001-05,  estabelecido  e\nSediado  na  Avenida  José  de  Souza  Araújo,  Nº  360,  Cohab  São\nFrancisco, Petrolina-PE, CEP 56.307-015.\nPRAZO DE VIGÊNCIA: O prazo de vigência da contratação é de 90\n(Noventa)  dias  contados especial ao disposto no artigo 72, inc.\nVIII,  da  Nova  Lei  de  Licitações,  AUTORIZO e  HOMOLOGO a\nINEXIGIBILIDADE DE LICITAÇÃO 030/2026.\nAUTORIZO a proceder-se à contratação, conforme abaixo descrito:\nOBJETO DA CONTRATAÇÃO: O objeto do presente instrumento é\na Contratação do profissional do setor artístico MIMIN DO GADO\npara realização de show musical na Festa da Missa do Vaqueiro,\nprevista para o dia 27 de dezembro de 2026.\nCONTRATADO:\nC  D  PRODUÇÕES,  CONSTRUTORA  E  LOCADORA  DE\nMÁQUINAS E VEÍCULOS LTDA,  inscrita  no  CNPJ sob o  nº\n34.621.167/0001-91, estabelecido e Sediado no Sítio Povoado Papa\nTerra, S/N, Zona Rural, Agua Branca-AL, CEP 57.490-000.\nPRAZO DE VIGÊNCIA: O prazo de vigência",
+      "orgao": "Maribondo",
+      "cnpj_orgao": "",
+      "municipio": "Maribondo",
+      "uf": "AL",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/2700000/2026-12-21/d9a2369baf5594c2dff9e327efff2847c656ab06.pdf",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "ao disposto no artigo 72, inc.\nVIII,  da  Nova  Lei  de  Licitações,  AUTORIZO e  HOMOLOGO a\nINEXIGIBILIDADE DE LICITAÇÃO 029/2026.\nAUTORIZO a proceder-se à contratação, conforme abaixo descrito:\nOBJETO DA CONTRATAÇÃO: O objeto do presente instrumento é\na  Contratação  do  profissional  do  setor  artístico  FABINHO\nTESTADO para realização de show musical na Festa da Missa do\nVaqueiro, prevista para o dia 27 de dezembro de 2026.\nCONTRATADO:\nFT  SHOWS  LTDA  CNPJ  39.998.900/0001-05,  estabelecido  e\nSediado  na  Avenida  José  de  Souza  Araújo,  Nº  360,  Cohab  São\nFrancisco, Petrolina-PE, CEP 56.307-015.\nPRAZO DE VIGÊNCIA: O prazo de vigência da contratação é de 90\n(Noventa)  dias  contados especial ao disposto no artigo 72, inc.\nVIII,  da  Nova  Lei  de  Licitações,  AUTORIZO e  HOMOLOGO a\nINEXIGIBILIDADE DE LICITAÇÃO 030/2026.\nAUTORIZO a proceder-se à contratação, conforme abaixo descrito:\nOBJETO DA CONTRATAÇÃO: O objeto do presente instrumento é\na Contratação do profissional do setor artístico MIMIN DO GADO\npara realização de show musical na Festa da Missa do Vaqueiro,\nprevista para o dia 27 de dezembro de 2026.\nCONTRATADO:\nC  D  PRODUÇÕES,  CONSTRUTORA  E  LOCADORA  DE\nMÁQUINAS E VEÍCULOS LTDA,  inscrita  no  CNPJ sob o  nº\n34.621.167/0001-91, estabelecido e Sediado no Sítio Povoado Papa\nTerra, S/N, Zona Rural, Agua Branca-AL, CEP 57.490-000.\nPRAZO DE VIGÊNCIA: O prazo de vigência",
+      "uid": "45a8774324359e4c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "87612537000190-1-000249/2026",
+      "titulo": "Credenciamento 14/2026",
+      "objeto": "O objeto deste edital é a seleção de projetos culturais e projetos de manutenção de espaços artísticos e culturais, para receberem apoio financeiro, relativos a Política Nacional Aldir Blanc de Fomento à Cultura, nos diversos setores culturais, por meio da celebração de Termo de Execução Cultural, com o objetivo de incentivar as diversas formas de manifestações culturais do Município de Passo Fundo/RS.",
+      "orgao": "MUNICIPIO DE PASSO FUNDO",
+      "cnpj_orgao": "87612537000190",
+      "municipio": "Passo Fundo",
+      "uf": "RS",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "Lei 14.133/2021, Art. 78, I Credenciamento: processo administrativo de chamamento público em que a Administração Pública convoca interessados em prestar serviços ou fornecer bens para que, preenchidos os requisitos necessários, se credenciem no órgão ou na entidade para executar o objeto quando convocados",
+      "valor_estimado": 1080000.0,
+      "data_publicacao": "2026-12-23T08:34:15",
+      "data_abertura": "2026-07-13T08:00:00",
+      "data_limite": "2026-07-13T08:00:00",
+      "link": "https://pncp.gov.br/app/editais/87612537000190/1/000249/2026",
+      "link_origem": "",
+      "score": 17,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
@@ -32,34 +97,70 @@
           "\\baldir blanc\\b",
           "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b"
         ],
-        "NEG": []
+        "NEG": [
+          "\\bmanutencao\\b|\\breforma\\b|\\bpavimentacao\\b|\\bobra(s)?\\b"
+        ]
       },
       "trecho": "",
-      "uid": "c215962f629e8d00"
+      "uid": "accf2e0e0de54fe3"
     },
     {
-      "fonte": "pncp",
-      "id_externo": "13909247000177-1-000213/2026",
-      "titulo": "Credenciamento 006/2026",
-      "objeto": "Credenciamento de artistas com vistas a realizarem apresentações públicas com vistas à realização de apresentações públicas durante as festividades do Réveillon 2027.",
-      "orgao": "MUNICIPIO DE REMANSO",
-      "cnpj_orgao": "13909247000177",
-      "municipio": "Remanso",
-      "uf": "BA",
+      "fonte": "pncp_search",
+      "id_externo": "04262432000121-1-000215/2026",
+      "titulo": "Edital de Chamamento Público nº 011/2026",
+      "objeto": "Credenciamento de interessados para a captação e seleção de cotas de patrocínio, por pessoas físicas e/ou jurídicas de direito privado, com ou sem fins lucrativos, visando o custeio parcial ou integral de atrações artísticas, premiações, equipamentos de Som e iluminação, estruturas de palcos, tendas e serviços necessários à realização do Réveillon e Carnaval de Coari – 2027, promovidos pela Secretaria Municipal de Cultura e Turismo, com direito de exibição de publicidade/merchandising em espaços e equipamentos públicos do município",
+      "orgao": "MUNICIPIO DE COARI",
+      "cnpj_orgao": "04262432000121",
+      "municipio": "Coari",
+      "uf": "AM",
       "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 12000.0,
-      "data_publicacao": "2026-12-22T14:36:00",
-      "data_abertura": "2026-12-22T08:00:00",
-      "data_limite": "2026-12-29T14:00:00",
-      "link": "https://pncp.gov.br/app/editais/13909247000177/1/000213/2026",
-      "link_origem": "https://imcompras.org/informacoescomplementares.php?cod_processo=3916761",
-      "score": 20,
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-23T10:39:00.390385013",
+      "data_abertura": "",
+      "data_limite": "2027-03-15T23:59",
+      "link": "https://pncp.gov.br/compras/04262432000121/2026/215",
+      "link_origem": "",
+      "score": 16,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": false,
       "hits": {
         "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "0385763bf7ebf424"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/2900801/2026-12-21/60c4a55660da89b7012dfcb516500df0b347940f.txt",
+      "titulo": "DOM Alcobaça/BA 2026-12-21",
+      "objeto": "1010/2024, bem como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa A PRAIA PRODUÇÕES E EVENTOS LTDA, CNPJ: 07.101.578/0001-83, para prestação \n\nde serviço de apresentação de show musical com a banda “CHEIRO DE AMOR”, a realizar-se no dia \n\n01 de janeiro de 2027, para realização das festividades do REVEILLON 2027, em praça pública, \n\nneste município de Alcobaça, no dia 01 de janeiro de 2027, O preço global estimado para contratação \n\né de R$ R$370.000,00 (trezentos e setenta mil reais),que serão pagos de forma parcelada, conforme 1010/2024, bem como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa ZE VAQUEIRO ORIGINAL MUSIC LTDA, CNPJ: 39.415.957/0001-34, para prestação de \n\nserviço de apresentação de show musical com o cantor “ZÉ VAQUEIRO”, a realizar-se no dia 02 de \n\njaneiro de 2027, para realização das festividades do REVEILLON 2027, em praça pública, neste \n\nmunicípio de Alcobaça, O preço global estimado para contratação é de R$ R$700.000,00 (setecentos \n\nmil reais),que serão pagos de forma parcelada, conforme estipulado no contrato. \n\n \n\n  \n\nAlcobaça como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa TO LIGADO SERVIÇOS DE ORGANIZAÇÃO E APOIO, CNPJ: 32.808.839/0001-47, \n\npara prestação de serviço de apresentação de show musical com a cantora “KLESSINHA”, a realizar-\n\nse no dia 03/01/2027, para comemoração do Réveillon de Alcobaça 2026/2027, no município de \n\nAlcobaça – BA. O preço global estimado para contratação é de R$250.000,00 (duzentos e cinquenta \n\nmil reais), que serão pagos de forma parcelada, conforme estipulado no contrato. \n\n \n\n  \n\nAlcobaça – BA, 21 de dezembro",
+      "orgao": "Alcobaça",
+      "cnpj_orgao": "",
+      "municipio": "Alcobaça",
+      "uf": "BA",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/2900801/2026-12-21/60c4a55660da89b7012dfcb516500df0b347940f.pdf",
+      "link_origem": "",
+      "score": 32,
+      "categoria": "EVENTO_MUNICIPAL",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)"
         ],
         "B": [
           "\\bfestividade(s)?\\b",
@@ -68,8 +169,75 @@
         "C": [],
         "NEG": []
       },
-      "trecho": "",
-      "uid": "f41fa5a559179304"
+      "trecho": "1010/2024, bem como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa A PRAIA PRODUÇÕES E EVENTOS LTDA, CNPJ: 07.101.578/0001-83, para prestação \n\nde serviço de apresentação de show musical com a banda “CHEIRO DE AMOR”, a realizar-se no dia \n\n01 de janeiro de 2027, para realização das festividades do REVEILLON 2027, em praça pública, \n\nneste município de Alcobaça, no dia 01 de janeiro de 2027, O preço global estimado para contratação \n\né de R$ R$370.000,00 (trezentos e setenta mil reais),que serão pagos de forma parcelada, conforme 1010/2024, bem como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa ZE VAQUEIRO ORIGINAL MUSIC LTDA, CNPJ: 39.415.957/0001-34, para prestação de \n\nserviço de apresentação de show musical com o cantor “ZÉ VAQUEIRO”, a realizar-se no dia 02 de \n\njaneiro de 2027, para realização das festividades do REVEILLON 2027, em praça pública, neste \n\nmunicípio de Alcobaça, O preço global estimado para contratação é de R$ R$700.000,00 (setecentos \n\nmil reais),que serão pagos de forma parcelada, conforme estipulado no contrato. \n\n \n\n  \n\nAlcobaça como, parecer jurídico \n\nfavorável emitido pela Procuradoria Geral do Município e deliberações favoráveis da Comissão \n\nPermanente de Licitação e do Controle Interno, pela referida contratação, HOMOLOGO a contratação \n\nda empresa TO LIGADO SERVIÇOS DE ORGANIZAÇÃO E APOIO, CNPJ: 32.808.839/0001-47, \n\npara prestação de serviço de apresentação de show musical com a cantora “KLESSINHA”, a realizar-\n\nse no dia 03/01/2027, para comemoração do Réveillon de Alcobaça 2026/2027, no município de \n\nAlcobaça – BA. O preço global estimado para contratação é de R$250.000,00 (duzentos e cinquenta \n\nmil reais), que serão pagos de forma parcelada, conforme estipulado no contrato. \n\n \n\n  \n\nAlcobaça – BA, 21 de dezembro",
+      "uid": "13d62d3296ca9351"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/3170800/2026-12-21/2da01f799b0c7ceceaade8d420ccc41eb4d8127a.txt",
+      "titulo": "DOM Várzea da Palma/MG 2026-12-21",
+      "objeto": "PALMA\nRESULTADO FINAL\n\nObjeto: CONTRATAÇÃO DA EMPRESA DAPI PRODUCOES E EVENTOS LTDA, INSCRITA NO CNPJ SOB Nº 68.272.317/0001-10,\nREPRESENTANTE DA BANDA CHICARAVANA PARA APRESENTAÇÃO DE SHOW MUSICAL NO DIA 01/01/2027, DURANTE AS\nFESTIVIDADES DO EVENTO RÉVEILLON 2027, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE\nCOMUNICAÇÃO E EVENTOS.\n\n40.000,00DAPI PRODUCOES E EVENTOS LTDAFornecedores:\n\nProduto Qtde Valor Sub TotalItem Unidade Marca\n\nHOMOLOGADO\nDAPI PRODUCOES E EVENTOS LTDA 40.000,00\n\nSHOW MUSICAL DA BANDA CHICARAVANA A\nSER REALIZADO NO DIA 01/01/2027, COM\nDURAÇÃO MÍNIMA DE 1H40MIN, E INÍCIO\nPREVISTO ÀS 00H20MIN, NA PRAÇA DE\nEVENTOS NA CIDADE DE VÁRZEA DA PALMA,\nDURANTE AS FESTIVIDADES",
+      "orgao": "Várzea da Palma",
+      "cnpj_orgao": "",
+      "municipio": "Várzea da Palma",
+      "uf": "MG",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/3170800/2026-12-21/2da01f799b0c7ceceaade8d420ccc41eb4d8127a.pdf",
+      "link_origem": "",
+      "score": 32,
+      "categoria": "EVENTO_MUNICIPAL",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b",
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "PALMA\nRESULTADO FINAL\n\nObjeto: CONTRATAÇÃO DA EMPRESA DAPI PRODUCOES E EVENTOS LTDA, INSCRITA NO CNPJ SOB Nº 68.272.317/0001-10,\nREPRESENTANTE DA BANDA CHICARAVANA PARA APRESENTAÇÃO DE SHOW MUSICAL NO DIA 01/01/2027, DURANTE AS\nFESTIVIDADES DO EVENTO RÉVEILLON 2027, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE\nCOMUNICAÇÃO E EVENTOS.\n\n40.000,00DAPI PRODUCOES E EVENTOS LTDAFornecedores:\n\nProduto Qtde Valor Sub TotalItem Unidade Marca\n\nHOMOLOGADO\nDAPI PRODUCOES E EVENTOS LTDA 40.000,00\n\nSHOW MUSICAL DA BANDA CHICARAVANA A\nSER REALIZADO NO DIA 01/01/2027, COM\nDURAÇÃO MÍNIMA DE 1H40MIN, E INÍCIO\nPREVISTO ÀS 00H20MIN, NA PRAÇA DE\nEVENTOS NA CIDADE DE VÁRZEA DA PALMA,\nDURANTE AS FESTIVIDADES",
+      "uid": "7b5e14bf7a29c0c2"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/4104303/2026-12-21/b2e310b7a0d5a18280f17d3dd39e6be95b5f3ca0.txt",
+      "titulo": "DOM Campo Mourão/PR 2026-12-21",
+      "objeto": "anual da \nSecretaria Municipal de \n\nCultura, garantindo \nidentificação visual das \n\nequipes e caracterização \ncênica em dança, teatro, \n\nmúsica e circo. A não \ncontratação poderá \n\nprejudicar a organização, \na identidade visual e a \nqualidade artística dos \n\neventos. \n\n3339039 2065 \n28 - campo \n\nmourão \ncultural \n\n187 SECULT \n\nCONTRATACAO DE \nSHOW MUSICAL E \n\nINTERVENSOES \nCULTURAIS NA \n\nFESTA NACIONAL \nDO CARNEIRO NO \n\nBURACO \n\nUNIDADE 333903923 R$ 800.000,00 maio/2027 \n\nA contratação de shows \nmusicais e intervenções \nculturais é necessária \n\npara compor a \nprogramação da Festa \n\nNacional do Carneiro no \nBuraco, valorizando a \ntradição municipal, o \nturismo e a economia \n\nlocal. A não contratação",
+      "orgao": "Campo Mourão",
+      "cnpj_orgao": "",
+      "municipio": "Campo Mourão",
+      "uf": "PR",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/4104303/2026-12-21/b2e310b7a0d5a18280f17d3dd39e6be95b5f3ca0.pdf",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "OUTRO_ARTISTICO",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "anual da \nSecretaria Municipal de \n\nCultura, garantindo \nidentificação visual das \n\nequipes e caracterização \ncênica em dança, teatro, \n\nmúsica e circo. A não \ncontratação poderá \n\nprejudicar a organização, \na identidade visual e a \nqualidade artística dos \n\neventos. \n\n3339039 2065 \n28 - campo \n\nmourão \ncultural \n\n187 SECULT \n\nCONTRATACAO DE \nSHOW MUSICAL E \n\nINTERVENSOES \nCULTURAIS NA \n\nFESTA NACIONAL \nDO CARNEIRO NO \n\nBURACO \n\nUNIDADE 333903923 R$ 800.000,00 maio/2027 \n\nA contratação de shows \nmusicais e intervenções \nculturais é necessária \n\npara compor a \nprogramação da Festa \n\nNacional do Carneiro no \nBuraco, valorizando a \ntradição municipal, o \nturismo e a economia \n\nlocal. A não contratação",
+      "uid": "d7f622be5dcacc87"
     }
   ]
 }
