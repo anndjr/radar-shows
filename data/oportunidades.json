@@ -1,133 +1,1003 @@
 {
-  "gerado_em": "2026-12-28T21:17:49",
-  "total_brutos": 342,
-  "total_aprovados": 120,
-  "total_novos": 13,
+  "gerado_em": "2026-12-29T03:30:54",
+  "total_brutos": 888,
+  "total_aprovados": 273,
+  "total_novos": 87,
   "oportunidades": [
     {
       "fonte": "pncp",
-      "id_externo": "08884066000101-1-000069/2026",
-      "titulo": "Inexigibilidade 00028/2026",
-      "objeto": "Contratação do Cantora “FABIANA SOUTO” para apresentação de show musical em comemorações a\nfesta de Réveillon do Município de Várzea/PB, que se realizará no dia 31 de Dezembro de 2026",
-      "orgao": "MUNICIPIO DE VARZEA",
-      "cnpj_orgao": "08884066000101",
-      "municipio": "Várzea",
+      "id_externo": "08868937000195-1-000068/2026",
+      "titulo": "Inexigibilidade 20/2026",
+      "objeto": "Execução dos serviços de apresentação musical, para a realização das festividades alusiva as comemorações de Emancipação política deste Município, a ser realizado em praça pública, no dia 20 de Dezembro de 2026, com a Banda Cavaleiros do Forró, show com duração 1:30 (Uma Hora e trinta minutos) de duração",
+      "orgao": "MUNICIPIO DE SERRA REDONDA",
+      "cnpj_orgao": "08868937000195",
+      "municipio": "Serra Redonda",
+      "uf": "PB",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 250000.0,
+      "data_publicacao": "2026-12-28T09:23:40",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08868937000195/1/000068/2026",
+      "link_origem": "",
+      "score": 70,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": true,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bservico(s)? de apresentac(ao|oes) (artistica|musical)",
+          "\\bempresario exclusivo\\b",
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "8fcbdc3c45eb04ca"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "94444247000140-1-000388/2026",
+      "titulo": "Inexigibilidade PRI 55/2026",
+      "objeto": "SHOW MUSICAL COM A BANDA FORRÓ MANIA PARA O DIA 20 DE DEZEMBRO AS 19h COM DURAÇÃO DE 3h PARA O EVENTO NATAL DO VALE EM VALE VÊNETO.",
+      "orgao": "MUNICIPIO DE SAO JOAO DO POLESINE",
+      "cnpj_orgao": "94444247000140",
+      "municipio": "São João do Polêsine",
+      "uf": "RS",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 13000.0,
+      "data_publicacao": "2026-12-28T11:25:13",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/94444247000140/1/000388/2026",
+      "link_origem": "",
+      "score": 54,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": true,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b",
+          "\\bshow(s)?\\b.{0,40}\\b(sertanej|forro|pagode|gospel|axe|piseiro|arrocha)",
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "bc1892e7f160a689"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "28561041000176-1-000056/2026",
+      "titulo": "Inexigibilidade 13573/2026",
+      "objeto": "Instalação de Forro / Peça Decorativa de Gesso - Teto / Parede",
+      "orgao": "MUNICIPIO DE BOM JARDIM",
+      "cnpj_orgao": "28561041000176",
+      "municipio": "Bom Jardim",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 3660.0,
+      "data_publicacao": "2026-12-28T09:51:29",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/28561041000176/1/000056/2026",
+      "link_origem": "",
+      "score": 18,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": true,
+      "hits": {
+        "A": [
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "d30c5f3c78a41847"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08868937000195-1-000069/2026",
+      "titulo": "Inexigibilidade 21/2026",
+      "objeto": "Execução dos serviços de apresentação musical, para a realização das festividades alusiva as comemorações de Emancipação política deste Município, a ser realizado em praça pública, no dia 20 de Dezembro de 2026, com o artista Matheus Felipe e banda, show com duração 1:40 (Uma Hora e quarenta minutos) de duração",
+      "orgao": "MUNICIPIO DE SERRA REDONDA",
+      "cnpj_orgao": "08868937000195",
+      "municipio": "Serra Redonda",
       "uf": "PB",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
       "valor_estimado": 80000.0,
-      "data_publicacao": "2026-12-28T07:50:22",
+      "data_publicacao": "2026-12-28T09:26:26",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08884066000101/1/000069/2026",
+      "link": "https://pncp.gov.br/app/editais/08868937000195/1/000069/2026",
       "link_origem": "",
       "score": 52,
       "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": false,
       "hits": {
         "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
           "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
-          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
-          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bservico(s)? de apresentac(ao|oes) (artistica|musical)",
           "\\bempresario exclusivo\\b"
         ],
         "B": [
-          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+          "\\bfestividade(s)?\\b"
         ],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "bba5a3c7159fe944"
+      "uid": "2beafc405c95a745"
     },
     {
       "fonte": "pncp",
-      "id_externo": "18318618000160-1-000427/2026",
-      "titulo": "Inexigibilidade IL 156/2026",
-      "objeto": "Contratação de empresa para prestação de serviços artísticos, mediante apresentação de show musical da Banda Jammil e Uma Noites, no dia 05 de fevereiro de 2027, às 23h, como parte da programação do Carnaval 2027, evento tradicional promovido pelo Município de Lagoa da Prata/MG.",
-      "orgao": "MUNICIPIO DE LAGOA DA PRATA",
-      "cnpj_orgao": "18318618000160",
-      "municipio": "Lagoa da Prata",
-      "uf": "MG",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 380000.0,
-      "data_publicacao": "2026-12-28T08:51:05",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/18318618000160/1/000427/2026",
-      "link_origem": "",
-      "score": 52,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
-          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
-          "\\bservico(s)? (artistico|artisticos|de sonorizacao artistica)",
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [
-          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
-        ],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "3cfaa6ea085eef18"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "01612650000150-1-000101/2026",
-      "titulo": "Inexigibilidade 33/2026",
-      "objeto": "CONTRATAÇÃO DE SHOW ARTISTICO DA BANDA KIEL DO ACORDEON, PARA AS FESTIVIDADES DE RÉVEILLON NO DIA 31 DEZEMBRO DE 2026, EM PRAÇA PÚBLICA NO MINICÍPIO DE SÃO DOMINGOS DO CARIRI",
-      "orgao": "MUNICIPIO DE SAO DOMINGOS DO CARIRI",
-      "cnpj_orgao": "01612650000150",
-      "municipio": "São Domingos do Cariri",
+      "id_externo": "08868937000195-1-000070/2026",
+      "titulo": "Inexigibilidade 22/2026",
+      "objeto": "Execução dos serviços de apresentação musical, para a realização das festividades alusiva as comemorações de Emancipação política deste Município, a ser realizado em praça pública, no dia 20 de Dezembro de 2026, com a Banda a Donas da Farra, show com duração 1:20 (Uma Hora e vinte minutos) de duração",
+      "orgao": "MUNICIPIO DE SERRA REDONDA",
+      "cnpj_orgao": "08868937000195",
+      "municipio": "Serra Redonda",
       "uf": "PB",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 45000.0,
-      "data_publicacao": "2026-12-28T08:37:20",
+      "valor_estimado": 80000.0,
+      "data_publicacao": "2026-12-28T09:28:28",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/01612650000150/1/000101/2026",
+      "link": "https://pncp.gov.br/app/editais/08868937000195/1/000070/2026",
       "link_origem": "",
+      "score": 52,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bservico(s)? de apresentac(ao|oes) (artistica|musical)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "e34dd8aad416de32"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "04262432000121-1-000218/2026",
+      "titulo": "Inexigibilidade 024/2026",
+      "objeto": "Contratação de serviço artístico destinado à apresentação de show musical da atração nacional “Raça Negra”, em alusão ao Réveillon – 2027, no município de Coari-AM",
+      "orgao": "MUNICIPIO DE COARI",
+      "cnpj_orgao": "04262432000121",
+      "municipio": "Coari",
+      "uf": "AM",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, c Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias.",
+      "valor_estimado": 600000.0,
+      "data_publicacao": "2026-12-28T10:37:02",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/04262432000121/1/000218/2026",
+      "link_origem": "http://www.licitacoari.com.br",
+      "score": 52,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)",
+          "\\bservico(s)? (artistico|artisticos|de sonorizacao artistica)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "95b67452fffcf9de"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13894886000106-1-000049/2026",
+      "titulo": "Inexigibilidade IG 033/2026",
+      "objeto": "contratação de empresa especializada em agenciamentos de banda e grupos musicais para a\r\ncontratação da banda de renome nacional: \"DEVINHO NOVAES\" para uma apresentação musical no\r\ntradicional evento \"Festival do Umbu\" no ano de 2027.",
+      "orgao": "MUNICIPIO DE MANOEL VITORINO",
+      "cnpj_orgao": "13894886000106",
+      "municipio": "Manoel Vitorino",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 300000.0,
+      "data_publicacao": "2026-12-28T11:24:34",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13894886000106/1/000049/2026",
+      "link_origem": "sai.io.org.br/site/PublicadoPncp/177640?localConsulta=2&title=2&cod=1767",
+      "score": 48,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "f57e6c95bc4d6c5a"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13894886000106-1-000050/2026",
+      "titulo": "Inexigibilidade IG 032/2026",
+      "objeto": "contratação de empresa especializada em agenciamentos de banda e grupos musicais para a\r\ncontratação da banda de renome nacional: \"EDUARDO COSTA\" para uma apresentação musical no\r\ntradicional evento \"Festival do Umbu\" no ano de 2027.",
+      "orgao": "MUNICIPIO DE MANOEL VITORINO",
+      "cnpj_orgao": "13894886000106",
+      "municipio": "Manoel Vitorino",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 590000.0,
+      "data_publicacao": "2026-12-28T11:34:35",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13894886000106/1/000050/2026",
+      "link_origem": "sai.io.org.br/site/PublicadoPncp/177642?localConsulta=2&title=2&cod=1767",
+      "score": 48,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "3c587c07eb9874e1"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13894886000106-1-000051/2026",
+      "titulo": "Inexigibilidade IG 031/2026",
+      "objeto": "contratação de empresa especializada em agenciamentos de banda e grupos musicais para a\r\ncontratação da banda de renome nacional: \"ALÊ FERRAZ\" para uma apresentação musical no tradicional\r\nevento \"Festival do Umbu\" no ano de 2027.",
+      "orgao": "MUNICIPIO DE MANOEL VITORINO",
+      "cnpj_orgao": "13894886000106",
+      "municipio": "Manoel Vitorino",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 80000.0,
+      "data_publicacao": "2026-12-28T11:39:12",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13894886000106/1/000051/2026",
+      "link_origem": "sai.io.org.br/site/PublicadoPncp/177643?localConsulta=2&title=2&cod=1767",
+      "score": 48,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "8172d5ffc91f138c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "10273548000169-1-000040/2026",
+      "titulo": "Inexigibilidade 016/2026",
+      "objeto": "CONTRATAÇÃO DE ATRAÇÃO ARTÍSTICA PARA O ENTRETENIMENTO DA POPULAÇÃO EM COMEMORAÇÃO ÀS FESTIVIDADES DO ANIVERSÁRIO DA EMANCIPAÇÃO POLÍTICA DO MUNICÍPIO DE CORTÊS/PE, EM 2026.",
+      "orgao": "MUNICIPIO DE CORTES",
+      "cnpj_orgao": "10273548000169",
+      "municipio": "Cortês",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 480000.0,
+      "data_publicacao": "2026-12-28T11:12:48",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/10273548000169/1/000040/2026",
+      "link_origem": "https://bnccompras.com/DirectBuy/DirectBuyView?param1=[gkz]ZX_ANdHgD99fl2dv9dqfxRPz_8KxdDWhyhVAkheUUsJGcj5/Sr8s8Ek12v6P3vjjFgFVw6FdgVQN6UpvUG05sbel8MEaBoidM2nVfphBq6w=",
       "score": 44,
       "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": false,
       "hits": {
         "A": [
-          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
           "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)",
           "\\bempresario exclusivo\\b"
         ],
         "B": [
-          "\\bfestividade(s)?\\b",
+          "\\baniversario (do |de |da )?(municipio|cidade|emancipacao)",
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "3d6ff6d90d4033a2"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25043621000183-1-000395/2026",
+      "titulo": "Inexigibilidade (18994) | 27-0/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA MEDIANTE INEXIGIBILIDADE PARA APRESENTAÇÃO DE SHOW ARTÍSTICO DO DJ \"JEFFZERO01\" NO DIA 02/01/2027 NO REVEILLÓN 2026/2027, COM RECURSOS DO GOVERNO ESTADUAL CONFORME PROCESSO N° 202600042020978, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE CULTURA, TURISMO, DESPORTO E LAZER.",
+      "orgao": "MUNICIPIO DE MORRO AGUDO DE GOIAS",
+      "cnpj_orgao": "25043621000183",
+      "municipio": "Morro Agudo de Goiás",
+      "uf": "GO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T09:42:01",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25043621000183/1/000395/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
           "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
         ],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "26c1abc718299810"
+      "uid": "b85f1eaa486e6a7a"
     },
     {
       "fonte": "pncp",
-      "id_externo": "27165695000118-1-000205/2026",
-      "titulo": "Inexigibilidade 000096/2026",
-      "objeto": "Contratação de show musical da cantora NANA NUNES, representada pela empresa CRISTIANE SANTOS SILVA, inscrita no CNPJ sob o nº 23.613.559/0001-92, para apresentação no dia 31 de julho de 2027, às 18h, durante a programação do evento, a ser realizado na entrada da Ilha do Gambá, no Município de Piúma/ES, com duração de 02 (duas) horas, no valor total de R$ 25.000,00 (vinte e cinco mil reais), com a finalidade de promover o lazer, o entretenimento, a integração social e a valorização da cultura local, por meio da música.",
-      "orgao": "MUNICIPIO DE PIUMA",
-      "cnpj_orgao": "27165695000118",
-      "municipio": "Piúma",
+      "id_externo": "13982640000196-1-000171/2026",
+      "titulo": "Inexigibilidade 069-26IN-PMG/2026",
+      "objeto": "ATO QUE AUTORIZA A CONTRATAÇÃO DIRETA -  \"CONTRATAÇÃO DA ATRAÇÃO MUSICAL ‘HENRY FREITAS’, PARA COMPOR A GRADE DE SHOWS DO “RÉVEILLON 2026/2027”, A SER REALIZADO NO DIA 31 DE DEZEMBRO DE 2026, NA PRAÇA HENRIQUE PEREIRA DONATO, “PRAÇA DO FEIJÃO”, EM GUANAMBI/BA, EVENTO ORGANIZADO PELA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, LAZER E TURISMO.”",
+      "orgao": "MUNICIPIO DE GUANAMBI",
+      "cnpj_orgao": "13982640000196",
+      "municipio": "Guanambi",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 700000.0,
+      "data_publicacao": "2026-12-28T09:53:48",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13982640000196/1/000171/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "9c7127c813b70da4"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13982640000196-1-000172/2026",
+      "titulo": "Inexigibilidade 070-26IN-PMG/2026",
+      "objeto": "ATO QUE AUTORIZA A CONTRATAÇÃO DIRETA -  \"CONTRATAÇÃO DA ATRAÇÃO MUSICAL ‘MANNU PINHEIRO’, PARA COMPOR A GRADE DE SHOWS DO “RÉVEILLON 2026/2027”, A SER REALIZADO NO DIA 31 DE DEZEMBRO DE 2026, NA PRAÇA HENRIQUE PEREIRA DONATO, “PRAÇA DO FEIJÃO”, EM GUANAMBI/BA, EVENTO ORGANIZADO PELA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, LAZER E TURISMO.”",
+      "orgao": "MUNICIPIO DE GUANAMBI",
+      "cnpj_orgao": "13982640000196",
+      "municipio": "Guanambi",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 40000.0,
+      "data_publicacao": "2026-12-28T09:57:26",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13982640000196/1/000172/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "f1146451db679f65"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25043621000183-1-000396/2026",
+      "titulo": "Inexigibilidade (18995) | 28-0/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA MEDIANTE INEXIGIBILIDADE PARA APRESENTAÇÃO DE SHOW ARTÍSTICO DO DJ \"WAM BASTER\" NO DIA 31/12/2026 NO REVEILLÓN 2026/2027, COM RECURSOS DO GOVERNO ESTADUAL CONFORME PROCESSO N° 202600042020978, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE CULTURA, TURISMO, DESPORTO E LAZER.",
+      "orgao": "MUNICIPIO DE MORRO AGUDO DE GOIAS",
+      "cnpj_orgao": "25043621000183",
+      "municipio": "Morro Agudo de Goiás",
+      "uf": "GO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 130000.0,
+      "data_publicacao": "2026-12-28T10:04:22",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25043621000183/1/000396/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "cf383687aa6c29c7"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25043621000183-1-000397/2026",
+      "titulo": "Inexigibilidade (18996) | 29-0/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA MEDIANTE INEXIGIBILIDADE PARA APRESENTAÇÃO DE SHOW ARTÍSTICO DO DJ \"BRENNO PAIXÃO\" NO DIA 01/01/2027 NO REVEILLÓN 2026/2027, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE CULTURA, TURISMO, DESPORTO E LAZER.",
+      "orgao": "MUNICIPIO DE MORRO AGUDO DE GOIAS",
+      "cnpj_orgao": "25043621000183",
+      "municipio": "Morro Agudo de Goiás",
+      "uf": "GO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 130000.0,
+      "data_publicacao": "2026-12-28T10:16:36",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25043621000183/1/000397/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "449fa2290987b5d0"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25043621000183-1-000398/2026",
+      "titulo": "Inexigibilidade (18997) | 30-0/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA MEDIANTE INEXIGIBILIDADE PARA APRESENTAÇÃO DE SHOW ARTÍSTICO DO CANTOR \"GABRIEL GAVA\" NO DIA 31/12/2026 NO REVEILLÓN 2026/2027, COM RECURSOS DO GOVERNO ESTADUAL CONFORME CONVÊNIO CÓDIGO 5213855 E PLANO DE AÇÃO N° 09032026-2-098747, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE CULTURA, TURISMO, DESPORTO E LAZER.",
+      "orgao": "MUNICIPIO DE MORRO AGUDO DE GOIAS",
+      "cnpj_orgao": "25043621000183",
+      "municipio": "Morro Agudo de Goiás",
+      "uf": "GO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 210000.0,
+      "data_publicacao": "2026-12-28T10:27:35",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25043621000183/1/000398/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "db0c48912d952a5a"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08097008000120-1-000180/2026",
+      "titulo": "Inexigibilidade 73/2026",
+      "objeto": "CONTRATAÇÃO DE APRESENTAÇÃO ARTÍSTICA (SHOW MUSICAL) DO CANTOR “PLACILLIO”, POR MEIO DA EMPRESA MAIS MUSIC SHOWS LTDA, POR OCASIÃO DA REALIZAÇÃO DA FESTA DE RÉVEILLON 2026, NO DIA 31 DE DEZEMBRO DE 2026, NO MUNICÍPIO DE ACARI-RN.",
+      "orgao": "MUNICIPIO DE ACARI",
+      "cnpj_orgao": "08097008000120",
+      "municipio": "Acari",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 100000.0,
+      "data_publicacao": "2026-12-28T10:44:36",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08097008000120/1/000180/2026",
+      "link_origem": "http://datacenter.aossoftware.com.br:8173/transparencia/",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "5a6d2df0b77ca18d"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "01609408000128-1-000231/2026",
+      "titulo": "Inexigibilidade 000115/2026",
+      "objeto": "CONTRATAÇÃO DA CANTORA THÍFANY PARA UMA APRESENTAÇÃO MUSICAL NA PRAÇA CENTRAL - PROGRAMAÇÃO DE REVEILLON 26/27",
+      "orgao": "MUNICIPIO DE MARATAIZES",
+      "cnpj_orgao": "01609408000128",
+      "municipio": "Marataízes",
       "uf": "ES",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 25000.0,
-      "data_publicacao": "2026-12-28T08:08:01",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T10:48:03",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/27165695000118/1/000205/2026",
+      "link": "https://pncp.gov.br/app/editais/01609408000128/1/000231/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ba5243bcb0ea2bb2"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "01609408000128-1-000232/2026",
+      "titulo": "Inexigibilidade 000116/2026",
+      "objeto": "CONTRATAÇÃO DO CANTOR DAVID BABIM PARA UMA APRESENTAÇÃO MUSICAL NO BAIRRO BOA VISTA - PROGRAMAÇÃO DO REVEILLON 2026/27",
+      "orgao": "MUNICIPIO DE MARATAIZES",
+      "cnpj_orgao": "01609408000128",
+      "municipio": "Marataízes",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 11000.0,
+      "data_publicacao": "2026-12-28T10:50:23",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/01609408000128/1/000232/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ba924b1c1e34a1e8"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "22681423000157-1-000103/2026",
+      "titulo": "Inexigibilidade 42/2026",
+      "objeto": "CONTRATAÇÃO DO ARTISTA NANDO CRUZ E BANDA PARA APRESENTAÇÃO MUSICAL, COM DURAÇÃO APROXIMADA 02HS. DUAS HORAS, NO DIA 01012027, NO EVENTO DO RÉVEILLON EM ATENDIMENTO À SECRETARIA MUNICIPAL DE CULTURA E TURISMO DE FRANCISCO SÁ-MG.",
+      "orgao": "MUNICIPIO DE FRANCISCO SA",
+      "cnpj_orgao": "22681423000157",
+      "municipio": "Francisco Sá",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 22000.0,
+      "data_publicacao": "2026-12-28T10:51:40",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/22681423000157/1/000103/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "0aba5bb513c125f9"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "22681423000157-1-000104/2026",
+      "titulo": "Inexigibilidade 43/2026",
+      "objeto": "CONTRATAÇÃO DO ARTISTA LUCIANO PACCO PARA APRESENTAÇÃO MUSICAL, COM DURAÇÃO MÍNIMA DE 01H30 UMA HORA E TRINTA MINUTOS, NO DIA 01012027, NO EVENTO DO RÉVEILLON EM ATENDIMENTO À SECRETARIA MUNICIPAL DE CULTURA E TURISMO DE FRANCISCO SÁ-MG.",
+      "orgao": "MUNICIPIO DE FRANCISCO SA",
+      "cnpj_orgao": "22681423000157",
+      "municipio": "Francisco Sá",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 27500.0,
+      "data_publicacao": "2026-12-28T10:53:41",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/22681423000157/1/000104/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "9358cbff43876f4d"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "22681423000157-1-000105/2026",
+      "titulo": "Inexigibilidade 44/2026",
+      "objeto": "CONTRATAÇÃO DO ARTISTA RICARDINHO DA BAHIA PARA APRESENTAÇÃO MUSICAL, COM DURAÇÃO APROXIMADA 02HS DUAS HORAS, NO DIA 02012027, NO EVENTO DO RÉVEILLON EM ATENDIMENTO À SECRETARIA MUNICIPAL DE CULTURA E TURISMO DE FRANCISCO SÁ-MG.",
+      "orgao": "MUNICIPIO DE FRANCISCO SA",
+      "cnpj_orgao": "22681423000157",
+      "municipio": "Francisco Sá",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T10:56:01",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/22681423000157/1/000105/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "b5523712d6bea0b3"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25043621000183-1-000399/2026",
+      "titulo": "Inexigibilidade (18998) | 31-0/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA MEDIANTE INEXIGIBILIDADE PARA APRESENTAÇÃO DE SHOW ARTÍSTICO DO DJ \"IURI TEIXEIRA\" NO DIA 01/01/2027 NO REVEILLÓN 2026/2027, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE CULTURA, TURISMO, DESPORTO E LAZER.",
+      "orgao": "MUNICIPIO DE MORRO AGUDO DE GOIAS",
+      "cnpj_orgao": "25043621000183",
+      "municipio": "Morro Agudo de Goiás",
+      "uf": "GO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 6500.0,
+      "data_publicacao": "2026-12-28T10:56:25",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25043621000183/1/000399/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ee36e9ad83ff5a6a"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13093786000180-1-000071/2026",
+      "titulo": "Inexigibilidade 32/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO DE TORCEDOR DO BREGA, MEDIANTE SEU REPRESENTANTE EXCLUSIVO, PARA APRESENTAÇÃO NO TRADICIONAL EVENTO EM COMEMORAÇÃO À FESTIVIDADE XXIV FESTIVAL DE ARTES ARTHUR BISPO DO ROSÁRIO, A SER REALIZADO NO DIA 16/01/2027",
+      "orgao": "MUNICIPIO DE JAPARATUBA",
+      "cnpj_orgao": "13093786000180",
+      "municipio": "Japaratuba",
+      "uf": "SE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 100000.0,
+      "data_publicacao": "2026-12-28T11:10:36",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13093786000180/1/000071/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ad30692260ba6b43"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13093786000180-1-000073/2026",
+      "titulo": "Inexigibilidade 34/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO DE WELITON O GORDINHO, MEDIANTE SEU REPRESENTANTE EXCLUSIVO, PARA APRESENTAÇÃO NO TRADICIONAL EVENTO EM COMEMORAÇÃO À FESTIVIDADE XXIV FESTIVAL DE ARTES ARTHUR BISPO DO ROSÁRIO, A SER REALIZADO NO DIA 15/01/2027",
+      "orgao": "MUNICIPIO DE JAPARATUBA",
+      "cnpj_orgao": "13093786000180",
+      "municipio": "Japaratuba",
+      "uf": "SE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 100000.0,
+      "data_publicacao": "2026-12-28T11:11:04",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13093786000180/1/000073/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "68999e60288877ae"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08355760000123-1-000106/2026",
+      "titulo": "Inexigibilidade 181203/2026",
+      "objeto": "Contratação de empresa especializada para realização de apresentação artística musical da atração FORROZÃO TROPYKÁLIA, destinada à programação cultural das festividades tradicionais de janeiro, alusivas ao padroeiro São Sebastião, promovidas pelo Município de Encanto/RN, a ser realizada no dia 20 de janeiro de 2027, em praça pública, com duração de 01h30min (uma hora e trinta minutos), conforme condições, especificações, obrigações e exigências estabelecidas no Termo de Referência.",
+      "orgao": "MUNICIPIO DE ENCANTO",
+      "cnpj_orgao": "08355760000123",
+      "municipio": "Encanto",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 250000.0,
+      "data_publicacao": "2026-12-28T11:17:13",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08355760000123/1/000106/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b",
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "2e533826f5e52e07"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174093000127-1-000462/2026",
+      "titulo": "Inexigibilidade 287/2026",
+      "objeto": "contratação para show musical com o grupo de PAGODE E CIA, para apresentação no RÉVEILLON/2026, no dia 31 de dezembro 2026, às 23:00 em Nova Almeida, na Serra.",
+      "orgao": "MUNICIPIO DA SERRA",
+      "cnpj_orgao": "27174093000127",
+      "municipio": "Serra",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 15000.0,
+      "data_publicacao": "2026-12-28T11:24:18",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174093000127/1/000462/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b",
+          "\\bshow(s)?\\b.{0,40}\\b(sertanej|forro|pagode|gospel|axe|piseiro|arrocha)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "2b880fc190c53fa6"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "76970383000192-1-000103/2026",
+      "titulo": "Inexigibilidade 17/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW DA BANDA GARRAFÃO PARA APRESENTAÇÃO ARTÍSTICA AO VIVO, COM DURAÇÃO DE 150 (cento e cinquenta) MINUTOS, DURANTE A PROGRAMAÇÃO OFICIAL DO PRÉ-RÉVEILLON DO MUNICÍPIO DE JARDIM OLINDA/PR, A REALIZAR-SE NO DIA 30 DE DEZEMBRO DE 2026",
+      "orgao": "MUNICIPIO DE JARDIM OLINDA",
+      "cnpj_orgao": "76970383000192",
+      "municipio": "Jardim Olinda",
+      "uf": "PR",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 20000.0,
+      "data_publicacao": "2026-12-28T12:27:37",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/76970383000192/1/000103/2026",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "f043393494816399"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11097292000149-1-000134/2026",
+      "titulo": "Inexigibilidade 89/2026",
+      "objeto": "CONTRATAÇÃO DO SHOW ARTISTICO DE MESTRE BI E A CIRANDA BELA ROSA, PARA APRESENTAÇÃO EM PRAÇA PÚBLICA NA COMUNIDADE DE VILA MENDES POR OCASIÃO DA TRADICIONAL FESTA DO NATAL DA VILA MENDES DESTE MUNÍCIPIO QUE SERÁ REALIZADA NO DIA 24 DE DEZEMBRO DE 2026.\n \n",
+      "orgao": "MUNICIPIO DE LIMOEIRO",
+      "cnpj_orgao": "11097292000149",
+      "municipio": "Limoeiro",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 5800.0,
+      "data_publicacao": "2026-12-28T10:47:11",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11097292000149/1/000134/2026",
       "link_origem": "",
       "score": 36,
       "categoria": "INEXIGIBILIDADE_ART74",
@@ -143,31 +1013,200 @@
         "NEG": []
       },
       "trecho": "",
-      "uid": "3d9bb383e1203448"
+      "uid": "0423ef83f38f0f8a"
     },
     {
       "fonte": "pncp",
-      "id_externo": "27167386000187-1-000294/2026",
-      "titulo": "Inexigibilidade 000066/2026",
-      "objeto": "Contratação de apresentação musical da banda “Banda RX2” no dia 31 (trinta e um) de dezembro de 2026, durante o “Réveillon 2026”, Município de Dores do Rio Preto/ES.",
-      "orgao": "MUNICIPIO DE DORES DO RIO PRETO",
-      "cnpj_orgao": "27167386000187",
-      "municipio": "Dores do Rio Preto",
+      "id_externo": "08782146000148-1-000440/2026",
+      "titulo": "Inexigibilidade 24/2026",
+      "objeto": "Contratação de Show Musical para o dia 16 de janeiro de 2027, na Tradicional Festa de Santa e Inês e São Sebastião",
+      "orgao": "MUNICIPIO DE DONA INES",
+      "cnpj_orgao": "08782146000148",
+      "municipio": "Dona Inês",
+      "uf": "PB",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 120000.0,
+      "data_publicacao": "2026-12-28T11:08:30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08782146000148/1/000440/2026",
+      "link_origem": "",
+      "score": 36,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "1820822e8b89770c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13093786000180-1-000072/2026",
+      "titulo": "Inexigibilidade 33/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO DA BANDA SERESTA DO FURACÃO, PARA APRESENTAÇÃO NA TRADICIONAL FESTA DAS CABACINHAS 2027, A SER REALIZADA NO DIA 17/01/2027",
+      "orgao": "MUNICIPIO DE JAPARATUBA",
+      "cnpj_orgao": "13093786000180",
+      "municipio": "Japaratuba",
+      "uf": "SE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T11:10:50",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13093786000180/1/000072/2026",
+      "link_origem": "",
+      "score": 36,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "cc4bc309c7c0e795"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "25064056000130-1-000084/2026",
+      "titulo": "Inexigibilidade (672) | 34-0/2026",
+      "objeto": "Contratação de empresa para prestação de Serviços de Show artístico da Cantor “KLEITON LIMA”, no dia 31 de dezembro de 2026, para Festividades de REVEILLON em Palmeiras do Tocantins – TO.",
+      "orgao": "MUNICIPIO DE PALMEIRAS DO TOCANTINS",
+      "cnpj_orgao": "25064056000130",
+      "municipio": "Palmeiras do Tocantins",
+      "uf": "TO",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T10:48:18",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/25064056000130/1/000084/2026",
+      "link_origem": "",
+      "score": 32,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b",
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "a64964796d132040"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27792373000107-1-000328/2026",
+      "titulo": "Inexigibilidade 209/2026",
+      "objeto": "[LICITANET] - Contratação de artistas e profissionais locais e regionais de arte, cultura em todas as suas manifestações e linguagens para composição da grade de apresentações e eventos e ações promovidas pela Prefeitura Municipal de Arraial do Cabo.",
+      "orgao": "MUNICIPIO DE ARRAIAL DO CABO",
+      "cnpj_orgao": "27792373000107",
+      "municipio": "Arraial do Cabo",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 7420.25,
+      "data_publicacao": "2026-12-28T09:19:34",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27792373000107/1/000328/2026",
+      "link_origem": "https://licitanet.com.br/sessao/212196",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\barraia\\w*\\b|\\bquermesse\\b|\\bmicareta\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "0f02a4d1b0acfd6f"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27792373000107-1-000329/2026",
+      "titulo": "Inexigibilidade 210/2026",
+      "objeto": "[LICITANET] -  Contratação de artistas e profissionais locais e regionais de arte, cultura em todas as suas manifestações e linguagens para composição da grade de apresentações e eventos e ações promovidas pela Prefeitura Municipal de Arraial do Cabo.",
+      "orgao": "MUNICIPIO DE ARRAIAL DO CABO",
+      "cnpj_orgao": "27792373000107",
+      "municipio": "Arraial do Cabo",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 7420.25,
+      "data_publicacao": "2026-12-28T09:31:43",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27792373000107/1/000329/2026",
+      "link_origem": "https://licitanet.com.br/sessao/212198",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\barraia\\w*\\b|\\bquermesse\\b|\\bmicareta\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "9fa061700953709c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174093000127-1-000460/2026",
+      "titulo": "Inexigibilidade 284/2026",
+      "objeto": "contratação para show musical com a cantora DALZY SALES, para apresentação no RÉVEILLON/2026, no dia 31 de dezembro 2026, às 20:00 em Manguinhos, na Serra.",
+      "orgao": "MUNICIPIO DA SERRA",
+      "cnpj_orgao": "27174093000127",
+      "municipio": "Serra",
       "uf": "ES",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 7000.0,
-      "data_publicacao": "2026-12-28T08:26:41",
+      "valor_estimado": 25000.0,
+      "data_publicacao": "2026-12-28T09:59:26",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/27167386000187/1/000294/2026",
+      "link": "https://pncp.gov.br/app/editais/27174093000127/1/000460/2026",
       "link_origem": "",
       "score": 28,
       "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": false,
       "hits": {
         "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
           "\\bempresario exclusivo\\b"
         ],
         "B": [
@@ -177,24 +1216,126 @@
         "NEG": []
       },
       "trecho": "",
-      "uid": "abc0ccf1e6f8c1b7"
+      "uid": "3d3d7159fd350ba2"
     },
     {
       "fonte": "pncp",
-      "id_externo": "08182313000110-1-000113/2026",
-      "titulo": "Inexigibilidade 41/2026",
-      "objeto": "Contratação dos artistas ZÉ CANTOR, THULLIO MILIONÁRIO e BANDA STYLLUS para realização de apresentação artística musical na Festa de Emancipação Política de Lagoa Nova/RN – 64 anos, no dia 02 de janeiro de 2027, em local público do Município de Lagoa Nova/RN. A festa é um evento público que faz parte do calendário oficial de festividades do Município.",
-      "orgao": "MUNICIPIO DE LAGOA NOVA",
-      "cnpj_orgao": "08182313000110",
-      "municipio": "Lagoa Nova",
+      "id_externo": "13982640000196-1-000173/2026",
+      "titulo": "Inexigibilidade 100320440/2026",
+      "objeto": "ATO QUE AUTORIZA A CONTRATAÇÃO DIRETA - “CONTRATAÇÃO DA BANDA LATITUDE 10, PARA COMPOR A GRADE DE SHOWS DO REVEILLON 2026/2027, REALIZADO NO DIA 31 DE DEZEMBRO DE 2026, NA PRAÇA HENRIQUE PEREIRA DONATO “PRAÇA DO FEIJÃO” EM GUANAMBI-BA, EVENTO ORGANIZADO PELA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, LAZER E TURISMO”",
+      "orgao": "MUNICIPIO DE GUANAMBI",
+      "cnpj_orgao": "13982640000196",
+      "municipio": "Guanambi",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T10:15:06",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13982640000196/1/000173/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "371231522636c7a4"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "10191799000102-1-000092/2026",
+      "titulo": "Inexigibilidade 030/2026",
+      "objeto": "Contratação de artista cuja finalidade é show para abrilhantar as festividades de Santos Reis, que acontecerá no dia 06 (seis) de janeiro do ano 2027 no Município de Cupira/PE. Artista Ycaro Andrade",
+      "orgao": "MUNICIPIO DE CUPIRA",
+      "cnpj_orgao": "10191799000102",
+      "municipio": "Cupira",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 30000.0,
+      "data_publicacao": "2026-12-28T10:22:42",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/10191799000102/1/000092/2026",
+      "link_origem": "https://bnccompras.com/DirectBuy/DirectBuyView?param1=[gkz]w49iuqQ2PldhVgWI8J8dEAIM7oJm6CQM6rnFHcmes3I2wL7pi9j8FMq_e01PaRTytWLdUHcjbhsIpUlVneQ0AXIVaGa8RW6ShSHDYmdVGFA=",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "fb127dcbe083573c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174093000127-1-000461/2026",
+      "titulo": "Inexigibilidade 286/2026",
+      "objeto": "contratação para show musical com a cantora LAILA ORLANDE, para apresentação no RÉVEILLON/2026, no dia 31 de dezembro 2026, às 23:00 em Praia de Carapebus, na Serra.",
+      "orgao": "MUNICIPIO DA SERRA",
+      "cnpj_orgao": "27174093000127",
+      "municipio": "Serra",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 15000.0,
+      "data_publicacao": "2026-12-28T10:25:21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174093000127/1/000461/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "77b0e518190b26a8"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08355760000123-1-000105/2026",
+      "titulo": "Inexigibilidade 181204/2026",
+      "objeto": "Contratação de empresa especializada para realização de apresentação artística musical da atração COLLO DE MENINA, destinada à programação cultural das festividades tradicionais de janeiro, alusivas ao padroeiro São Sebastião, promovidas pelo Município de Encanto/RN, a ser realizada no dia 19 de janeiro de 2027, em praça pública, com duração de 01h30min (uma hora e trinta minutos), conforme condições, especificações, obrigações e exigências estabelecidas no Termo de Referência.",
+      "orgao": "MUNICIPIO DE ENCANTO",
+      "cnpj_orgao": "08355760000123",
+      "municipio": "Encanto",
       "uf": "RN",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 500000.0,
-      "data_publicacao": "2026-12-28T08:43:14",
+      "valor_estimado": 150000.0,
+      "data_publicacao": "2026-12-28T10:36:49",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08182313000110/1/000113/2026",
+      "link": "https://pncp.gov.br/app/editais/08355760000123/1/000105/2026",
       "link_origem": "",
       "score": 28,
       "categoria": "INEXIGIBILIDADE_ART74",
@@ -211,24 +1352,24 @@
         "NEG": []
       },
       "trecho": "",
-      "uid": "82ff390d2b2a705c"
+      "uid": "d0e0b7f3f10877e2"
     },
     {
       "fonte": "pncp",
-      "id_externo": "08349086000174-1-000159/2026",
-      "titulo": "Inexigibilidade 56/2026",
-      "objeto": "Contratação de empresa detentora de representação artística exclusiva para a realização de apresentação musical ao vivo de Alysson Fernandes & Lostalgia, consagrada no cenário nacional, para realização de show ao vivo com sua Banda como parte da programação oficial do Tradicional Réveillon 2026 do município de Felipe Guerra-RN, a ser realizado no dia 31 de dezembro de 2026, em conformidade com as condições, especificações e demais exigências estabelecidas no Termo de Referência e no instrumento contratual.",
-      "orgao": "MUNICIPIO DE FELIPE GUERRA",
-      "cnpj_orgao": "08349086000174",
-      "municipio": "Felipe Guerra",
-      "uf": "RN",
+      "id_externo": "01609408000128-1-000233/2026",
+      "titulo": "Inexigibilidade 000117/2026",
+      "objeto": "CONTRATAÇÃO DA DJ ALINE MINETE PARA UMA APRESENTAÇÃO MUSICAL NO BAIRRO PRAIA DOS CAÇÕES - PROGRAMAÇÃO DO REVEILLON 2026/27",
+      "orgao": "MUNICIPIO DE MARATAIZES",
+      "cnpj_orgao": "01609408000128",
+      "municipio": "Marataízes",
+      "uf": "ES",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 90000.0,
-      "data_publicacao": "2026-12-28T08:50:23",
+      "valor_estimado": 1500.0,
+      "data_publicacao": "2026-12-28T10:54:46",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08349086000174/1/000159/2026",
+      "link": "https://pncp.gov.br/app/editais/01609408000128/1/000233/2026",
       "link_origem": "",
       "score": 28,
       "categoria": "INEXIGIBILIDADE_ART74",
@@ -245,199 +1386,1516 @@
         "NEG": []
       },
       "trecho": "",
-      "uid": "231ae21591db6eb8"
+      "uid": "0b4d34d18ff62342"
     },
     {
       "fonte": "pncp",
-      "id_externo": "08109126000100-1-000737/2026",
-      "titulo": "Inexigibilidade 366/2026",
-      "objeto": "Contratação da Banda Sons & Encantos, representada pela empresa AI REMOTE RN LTDA, inscrita no CNPJ nº 55.785.881/0001-95 para realização de show religioso no dia 07 de dezembro de 2026, durante a programação do evento “Festival Católico”, integrante da 34ª Festa da Imaculada Conceição, em Currais Novos/RN.",
-      "orgao": "MUNICIPIO DE CURRAIS NOVOS",
-      "cnpj_orgao": "08109126000100",
-      "municipio": "Currais Novos",
+      "id_externo": "08077265000108-1-000117/2026",
+      "titulo": "Inexigibilidade 47/2026",
+      "objeto": "Apresentação artística de Michele Andrade no réveillon de Areia Branca RN.",
+      "orgao": "MUNICIPIO DE AREIA BRANCA",
+      "cnpj_orgao": "08077265000108",
+      "municipio": "Areia Branca",
       "uf": "RN",
       "modalidade": "Inexigibilidade",
       "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 1800.0,
-      "data_publicacao": "2026-12-28T07:32:48",
+      "valor_estimado": 250000.0,
+      "data_publicacao": "2026-12-28T10:55:51",
       "data_abertura": "",
       "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08109126000100/1/000737/2026",
+      "link": "https://pncp.gov.br/app/editais/08077265000108/1/000117/2026",
       "link_origem": "",
-      "score": 24,
+      "score": 28,
       "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": false,
       "hits": {
         "A": [
-          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
           "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "3d6fbbfa79851dac"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "07954605000160-1-001243/2026",
-      "titulo": "Inexigibilidade 12153/2026/2026",
-      "objeto": "Contratação da atração de  “Alcione”,  através  de  sua representante exclusiva, a empresa  O GUARANY PRODUCOES ARTISTICAS LTDA,    para se apresentar no evento Ciclo Carnavalesco 2027, através da Secretaria Municipal da Cultura - SECULTFOR, de acordo com as especificações previstas no Termo de Referência.",
-      "orgao": "MUNICIPIO DE FORTALEZA",
-      "cnpj_orgao": "07954605000160",
-      "municipio": "Fortaleza",
-      "uf": "CE",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 510000.0,
-      "data_publicacao": "2026-12-28T08:09:47",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/07954605000160/1/001243/2026",
-      "link_origem": "https://compras.sepog.fortaleza.ce.gov.br/",
-      "score": 24,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "30fce7aa79f8861c"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "08349086000174-1-000158/2026",
-      "titulo": "Inexigibilidade 57/2026",
-      "objeto": "Contratação de empresa especializada na prestação de serviços artísticos, culturais, cenográficos e de apoio operacional, destinados à concepção, produção, montagem e realização da programação natalina municipal, por meio da apresentação da produção autoral denominada “Trilha Encantada de Natal — A Fantástica Fábrica dos Sonhos: O Musical”, em conformidade com as condições, especificações, quantitativos e demais exigências estabelecidas neste Termo de Referência.",
-      "orgao": "MUNICIPIO DE FELIPE GUERRA",
-      "cnpj_orgao": "08349086000174",
-      "municipio": "Felipe Guerra",
-      "uf": "RN",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 12000.0,
-      "data_publicacao": "2026-12-28T08:24:07",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08349086000174/1/000158/2026",
-      "link_origem": "",
-      "score": 24,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bservico(s)? (artistico|artisticos|de sonorizacao artistica)",
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "4028117e7192e691"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "27165695000118-1-000204/2026",
-      "titulo": "Inexigibilidade 000097/2026",
-      "objeto": "CONTRATAÇÃO DE PROFISSIONAL DO SETOR ARTISTICO DA BANDA MC6",
-      "orgao": "MUNICIPIO DE PIUMA",
-      "cnpj_orgao": "27165695000118",
-      "municipio": "Piúma",
-      "uf": "ES",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 30000.0,
-      "data_publicacao": "2026-12-28T07:53:54",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/27165695000118/1/000204/2026",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "595e7f81b42c6d75"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "82821208000136-1-000049/2026",
-      "titulo": "Edital de Chamamento Público nº 33/2026",
-      "objeto": "[Portal de Compras Públicas] - CREDENCIAMENTO DE BANDAS PARA PRESTAÇÃO DE SERVIÇOS DE ANIMAÇÃO MUSICAL EM EVENTOS REALIZADOS PELO SETOR DE CULTURA E PELOS GRUPOS DE IDOSOS INSCRITOS NO PROGRAMA MUNICIPAL DA TERCEIRA IDADE DESTA MUNICIPALIDADE.",
-      "orgao": "MUNICIPIO DE ITAPIRANGA",
-      "cnpj_orgao": "82821208000136",
-      "municipio": "Itapiranga",
-      "uf": "SC",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-03-18T15:26:47.095579",
-      "data_abertura": "",
-      "data_limite": "2027-12-31T00:00",
-      "link": "https://pncp.gov.br/compras/82821208000136/2026/49",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "a17e08b121e70078"
-    },
-    {
-      "fonte": "pncp_search",
-      "id_externo": "18385120000110-1-000103/2026",
-      "titulo": "Edital nº 079/2026",
-      "objeto": "Contratação de empresa para prestação de\nserviços de locação de trio elétrico, apresentação artística musical de fanfarra e bateria\nde escola de samba para animação e entretenimento do público durante as festividades\nde Carnaval 2027, do Município de Simonésia/MG, conforme especificações constantes no Termo de Referência, em atendimento as necessidades da Secretaria Municipal de\nCultura e Turismo.",
-      "orgao": "MUNICIPIO DE SIMONESIA",
-      "cnpj_orgao": "18385120000110",
-      "municipio": "Simonésia",
-      "uf": "MG",
-      "modalidade": "Pregão - Eletrônico",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-28T14:03:44.784101169",
-      "data_abertura": "",
-      "data_limite": "2027-01-14T09:00",
-      "link": "https://pncp.gov.br/compras/18385120000110/2026/103",
-      "link_origem": "",
-      "score": 20,
-      "categoria": "EVENTO_MUNICIPAL",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
         ],
         "B": [
-          "\\bfestividade(s)?\\b",
           "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
         ],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "8fbd7d54ed66bdde"
+      "uid": "9d65460705efa3b9"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "22681423000157-1-000106/2026",
+      "titulo": "Inexigibilidade 45/2026",
+      "objeto": "CONTRATAÇÃO DA BANDA SWINGÃO DO GUETTO PARA APRESENTAÇÃO MUSICAL, COM DURAÇÃO APROXIMADA 02HS DUAS HORAS, NO DIA 02012027, NO EVENTO DO RÉVEILLON EM ATENDIMENTO À SECRETARIA MUNICIPAL DE CULTURA E TURISMO DE FRANCISCO SÁ-MG.",
+      "orgao": "MUNICIPIO DE FRANCISCO SA",
+      "cnpj_orgao": "22681423000157",
+      "municipio": "Francisco Sá",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, a Inexigibilidade de Licitação: a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos.",
+      "valor_estimado": 50000.0,
+      "data_publicacao": "2026-12-28T10:57:49",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/22681423000157/1/000106/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "4f43291dec1b70ad"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "22681423000157-1-000107/2026",
+      "titulo": "Inexigibilidade 46/2026",
+      "objeto": "CONTRATAÇÃO DA BANDA SER SAMBA PARA APRESENTAÇÃO MUSICAL, COM DURAÇÃO APROXIMADA 02HS DUAS HORAS, NO DIA 31122026, NO EVENTO DO RÉVEILLON EM ATENDIMENTO À SECRETARIA MUNICIPAL DE CULTURA E TURISMO DE FRANCISCO SÁ-MG.",
+      "orgao": "MUNICIPIO DE FRANCISCO SA",
+      "cnpj_orgao": "22681423000157",
+      "municipio": "Francisco Sá",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, a Inexigibilidade de Licitação: a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos.",
+      "valor_estimado": 35000.0,
+      "data_publicacao": "2026-12-28T10:59:03",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/22681423000157/1/000107/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ff4f132857ed40f3"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08349102000129-1-000147/2026",
+      "titulo": "Inexigibilidade 30/2026",
+      "objeto": "Contratação de pessoa jurídica para realização de apresentação artística musical ao vivo de Lucas Boquinha durante a 20ª edição da Festa de São Sebastião 2027, integrante do calendário oficial de festividades do Município de Caraúbas/RN, em atendimento às necessidades da Secretaria Municipal de Cultura e Turismo – SECULT.",
+      "orgao": "MUNICIPIO DE CARAUBAS",
+      "cnpj_orgao": "08349102000129",
+      "municipio": "Caraúbas",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 40000.0,
+      "data_publicacao": "2026-12-28T11:15:21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08349102000129/1/000147/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "1694c56f179a1c8a"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08355760000123-1-000107/2026",
+      "titulo": "Inexigibilidade 181202/2026",
+      "objeto": "Contratação de empresa especializada para realização de apresentação artística musical da cantora MICHELE ANDRADE, destinada à programação cultural das festividades tradicionais de janeiro, promovidas pelo Município de Encanto/RN, a ser realizada no dia 19 de janeiro de 2027, com duração de 01h30min (uma hora e trinta minutos), conforme condições, especificações, obrigações e exigências estabelecidas no Termo de Referência.",
+      "orgao": "MUNICIPIO DE ENCANTO",
+      "cnpj_orgao": "08355760000123",
+      "municipio": "Encanto",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 300000.0,
+      "data_publicacao": "2026-12-28T12:12:56",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08355760000123/1/000107/2026",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "4992ccf6f79c3478"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08109126000100-1-000738/2026",
+      "titulo": "Inexigibilidade 367/2026",
+      "objeto": "Contratação da Banda Kyrie, representada pela empresa 60.296.187 MATHEUS DE MENEZES COSTA, inscrita no CNPJ nº 60.296.187/0001-44, para realização de show religioso no dia 06 de dezembro de 2026, durante a programação do evento “Festival Católico”, integrante da 34ª Festa da Imaculada Conceição, em Currais Novos/RN.",
+      "orgao": "MUNICIPIO DE CURRAIS NOVOS",
+      "cnpj_orgao": "08109126000100",
+      "municipio": "Currais Novos",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 2000.0,
+      "data_publicacao": "2026-12-28T09:06:53",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08109126000100/1/000738/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "0a0d05c6e6ce7557"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000880/2026",
+      "titulo": "Inexigibilidade 888/2026",
+      "objeto": "Contratação da empresa LL Vilas Eventos Ltda, inscrita no CNPJ sob o n.º 27.673.878/0001-44, para apresentação artística musical infantil do espetáculo “3 Palavrinhas – Deus é Tão Bom 2”, promovido pela Secretaria Municipal de Cultura.",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 240000.0,
+      "data_publicacao": "2026-12-28T09:14:34",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000880/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "09470a1fe7d377fc"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "01612478000135-1-000077/2026",
+      "titulo": "Inexigibilidade 21/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAÇÃO DE SHOW ARTÍSTICO COM A BANDA “CACAU COM RAPADURA” NA FESTA DA VIRADA E FEIRA LIVRE , EDIÇÃO 2026 DO MUNICÍPIO DE PATISMG",
+      "orgao": "MUNICIPIO DE PATIS",
+      "cnpj_orgao": "01612478000135",
+      "municipio": "Patis",
+      "uf": "MG",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 17000.0,
+      "data_publicacao": "2026-12-28T09:43:28",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/01612478000135/1/000077/2026",
+      "link_origem": "https://www.patis.mg.gov.br/licitacoes/editais",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "1e3759010b26931b"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "42498600000171-1-005486/2026",
+      "titulo": "Inexigibilidade 08978/202/2026",
+      "objeto": "Apresentação artística, do Glauo Zulo para o Projeto Giro Cultural.",
+      "orgao": "ESTADO DO RIO DE JANEIRO",
+      "cnpj_orgao": "42498600000171",
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 0.0,
+      "data_publicacao": "2026-12-28T09:53:15",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/42498600000171/1/005486/2026",
+      "link_origem": "https://www.compras.rj.gov.br",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "b9a0eee9ba24c4f9"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000883/2026",
+      "titulo": "Inexigibilidade 891/2026",
+      "objeto": "Contratação da Sociedade Musical da Nova Aurora, inscrita no CNPJ sob o n.º 29.700.119/0001-59 para realização de 02 (duas) apresentações artísticas musicais da Orquestra de Sopros da Nova Aurora, durante o evento “Natal Magia Macaé 2026”, visando atender às necessidades da Secretaria Municipal de Cultura.",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 80000.0,
+      "data_publicacao": "2026-12-28T10:02:56",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000883/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "416b5fe0e0a17d02"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11097292000149-1-000128/2026",
+      "titulo": "Inexigibilidade 72/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW DA ATRAÇÃO “ROBBY” POR OCASIÃO DA FESTA DA BANANA DESTE MUNÍCIPIO QUE SERÁ REALIZADA NO DIA 14 NOVEMBRO DE 2026 NA CIDADE DE LIMOEIRO/PE.",
+      "orgao": "MUNICIPIO DE LIMOEIRO",
+      "cnpj_orgao": "11097292000149",
+      "municipio": "Limoeiro",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 60000.0,
+      "data_publicacao": "2026-12-28T10:20:21",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11097292000149/1/000128/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "e853a3c2d51a9773"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "42498600000171-1-005489/2026",
+      "titulo": "Inexigibilidade 08974/202/2026",
+      "objeto": "Realização de 01 (uma) apresentação artística, no âmbito do Projeto Giro Cultural, promovido pela Fundação Anita Mantuano de Artes do Estado do Rio de Janeiro – FUNARJ",
+      "orgao": "ESTADO DO RIO DE JANEIRO",
+      "cnpj_orgao": "42498600000171",
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 0.0,
+      "data_publicacao": "2026-12-28T10:40:19",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/42498600000171/1/005489/2026",
+      "link_origem": "https://www.compras.rj.gov.br",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ef840d2942371fd5"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11097292000149-1-000133/2026",
+      "titulo": "Inexigibilidade 80/2026",
+      "objeto": "CONTRATAÇÃO DO ARTISTA ANDERSON MIGUEL E A CIRANDA RAIZ DA MATA NORTE PARA APRESENTAÇÃO EM PRAÇA PÚBLICA POR OCASIÃO DA FESTA DE NOSSA SENHORA DA APRESENTAÇÃO 2026, QUE SERÁ REALIZADA NO DIA 21 DE NOVEMBRO DE 2026, NA RUA DA MATRIZ - LIMOEIRO-PE.",
+      "orgao": "MUNICIPIO DE LIMOEIRO",
+      "cnpj_orgao": "11097292000149",
+      "municipio": "Limoeiro",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 10000.0,
+      "data_publicacao": "2026-12-28T10:41:04",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11097292000149/1/000133/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "d71142b813a5268c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "10404184000109-1-000753/2026",
+      "titulo": "Inexigibilidade 472 | Processo 528/2026",
+      "objeto": "CONTRATACAO DE OZEAS LEAO DE SOUZA  INSCRITO NO CNPJ N  27.114.573 0001 00  PARA APRESENTACOES ARTISTICAS DA ORQUESTRA MAESTRO OSEAS NOS EVENTOS ULTIMO FREVO DO ANO  EM 27 12 2026  NO CLUBE VASSOURINHAS  E BLOCO A SOPA  PREVIA   EM 31 12 2026  NO SITIO HISTORICO  NO VALOR TOTAL DE R  18.000 00  COM FUNDAMENTO NO ART. 74  II  DA LEI N  14.133 2021.",
+      "orgao": "MUNICIPIO DE OLINDA",
+      "cnpj_orgao": "10404184000109",
+      "municipio": "Olinda",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 18000.0,
+      "data_publicacao": "2026-12-28T10:43:16",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/10404184000109/1/000753/2026",
+      "link_origem": " ",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "77978651569ce399"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "46137444000174-1-001079/2026",
+      "titulo": "Inexigibilidade 965/2026",
+      "objeto": "Contratação de 01 (uma) apresentação musical ao vivo (show completo 100% ao vivo, sem uso de VS ou bases pré-gravadas), com equipe de 07 (sete) profissionais e duração de 02h00 (duas horas). SEI 3500709.426.00004049/2026-31.\r\n",
+      "orgao": "MUNICIPIO DE AGUDOS",
+      "cnpj_orgao": "46137444000174",
+      "municipio": "Agudos",
+      "uf": "SP",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 10000.0,
+      "data_publicacao": "2026-12-28T10:48:46",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/46137444000174/1/001079/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "502bc4d1baa43d5e"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27165562000141-1-000139/2026",
+      "titulo": "Inexigibilidade 000069/2026",
+      "objeto": "Show Musical da dupla Fiduma & Jeca.",
+      "orgao": "MUNICIPIO DE AFONSO CLAUDIO",
+      "cnpj_orgao": "27165562000141",
+      "municipio": "Afonso Cláudio",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 250000.0,
+      "data_publicacao": "2026-12-28T10:53:46",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27165562000141/1/000139/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "cd1b61f1aaad138b"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11508942000100-1-005803/2026",
+      "titulo": "Inexigibilidade 6201.5835/2026",
+      "objeto": "APRESENTAÇÃO ARTISTICA DE VARIETÉ DIA DO PALHAÇO (HOMENAGEM À PALHAÇA KEKE KERUBINA, NO DIA 27/12/2026, PARQUE DAS GRAÇAS, CONF O SAC 1274126/2026 E TERMO INEX 6610/26 GGACF/FCCR. CICLO NATALINO 2026. SEI: 17.011813/2026-93",
+      "orgao": "FUNDACAO DE CULTURA CIDADE DO RECIFE",
+      "cnpj_orgao": "11508942000100",
+      "municipio": "Recife",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-28T10:56:16",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11508942000100/1/005803/2026",
+      "link_origem": "http://portaldecompras.recife.pe.gov.br/",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "990cf396194390c5"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11508942000100-1-005804/2026",
+      "titulo": "Inexigibilidade 6201.5836/2026",
+      "objeto": "APRESENTAÇÃO ARTISTICA DE VARIETÉ DIA DO PALHAÇO (HOMENAGEM À PALHAÇA BAJU), NO DIA 27/12/2026, CAIS DA ALFANDEGA, CONF O SAC 12747127/2026 E TERMO INEX 6611/26 GGACF/FCCR. CICLO NATALINO 2026. SEI: 17.011812/2026-49",
+      "orgao": "FUNDACAO DE CULTURA CIDADE DO RECIFE",
+      "cnpj_orgao": "11508942000100",
+      "municipio": "Recife",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 8000.0,
+      "data_publicacao": "2026-12-28T11:06:43",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11508942000100/1/005804/2026",
+      "link_origem": "http://portaldecompras.recife.pe.gov.br/",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "f9a2b44a0dd6874d"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11508942000100-1-005805/2026",
+      "titulo": "Inexigibilidade 6201.5837/2026",
+      "objeto": "APRESENTAÇÃO ARTISTICA DE VARIETÉ DIA DO PALHAÇO (HOMENAGEM À PALHAÇA MESTRA DIANA SHOW), NO DIA 27/12/2026, PARQUE DA TAMARINEIRA, CONF O SAC 12747125/2026 E TERMO INEX 6609/26 GGACF/FCCR. CICLO NATALINO 2026. SEI: 17.011800/2026-14",
+      "orgao": "FUNDACAO DE CULTURA CIDADE DO RECIFE",
+      "cnpj_orgao": "11508942000100",
+      "municipio": "Recife",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-28T11:24:23",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11508942000100/1/005805/2026",
+      "link_origem": "http://portaldecompras.recife.pe.gov.br/",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "b4ceb72cb3352b72"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "94444247000140-1-000387/2026",
+      "titulo": "Inexigibilidade PRI 56/2026",
+      "objeto": "SHOW COM A BANDA SAFIRA NO DIA 19 DE DEZEMBRO AS 20h NA PRAÇA MUNICIPAL COM DURAÇÃO DE 3h30 PARA O EVENTO NATAL ENCANTADO DE SÃO JOÃO DO POLÊSINE.",
+      "orgao": "MUNICIPIO DE SAO JOAO DO POLESINE",
+      "cnpj_orgao": "94444247000140",
+      "municipio": "São João do Polêsine",
+      "uf": "RS",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 15000.0,
+      "data_publicacao": "2026-12-28T11:24:39",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/94444247000140/1/000387/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "c25b275731ffcd7c"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27142058000126-1-000828/2026",
+      "titulo": "Inexigibilidade 366/2026",
+      "objeto": "CONTRATAÇÃO DA ATRAÇÃO \" TOMATE \", NO EVENTO \"ARENA DE VERÃO\"",
+      "orgao": "MUNICIPIO DE VITORIA",
+      "cnpj_orgao": "27142058000126",
+      "municipio": "Vitória",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 345000.0,
+      "data_publicacao": "2026-12-28T11:37:30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27142058000126/1/000828/2026",
+      "link_origem": "",
+      "score": 24,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "38816ddc2e76da7d"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13810544000160-1-000117/2026",
+      "titulo": "Inexigibilidade 032/2026",
+      "objeto": "Contratação de pessoa jurídica para prestação de serviços de apresentação artístico musical do cantor “ARTUZINHO CANTOR”, a ser realizada no dia 03 de janeiro de 2027, na localidade do Povoado de Arrecifes do Município de Lajedinho - Bahia, durante as festividades II Cavalgada do Povoado de Arrecifes, visando à valorização das manifestações culturais, à promoção da convivência familiar e comunitária e ao fortalecimento das tradições natalinas, mediante Inexigibilidade de Licitação, com fundamento no art. 74, inciso II, §2º, da Lei Federal nº 14.133/2021.",
+      "orgao": "MUNICIPIO DE LAJEDINHO",
+      "cnpj_orgao": "13810544000160",
+      "municipio": "Lajedinho",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 16000.0,
+      "data_publicacao": "2026-12-28T10:05:36",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13810544000160/1/000117/2026",
+      "link_origem": "sai.io.org.br/site/PublicadoPncp/177625?localConsulta=2&title=2&cod=6273",
+      "score": 20,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcavalgada\\b",
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "e164030f049910e0"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000882/2026",
+      "titulo": "Inexigibilidade 889/2026",
+      "objeto": "Contratação da artista TATIANA SILVA VERAS para atender ao evento “Réveillon 2026/2027\", que será realizado no Cria Sana, no dia 31 de janeiro de 2027 às 21:30 horas.",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-28T09:45:45",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000882/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "8291b95d6de94fcf"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "10191799000102-1-000091/2026",
+      "titulo": "Inexigibilidade 029/2026",
+      "objeto": "Contratação de artista cuja finalidade é show para abrilhantar as festividades de Santos Reis, que acontecerá no dia 05 (cinco) de janeiro do ano 2027 no Município de Cupira/PE. Artista Aldair Playboy",
+      "orgao": "MUNICIPIO DE CUPIRA",
+      "cnpj_orgao": "10191799000102",
+      "municipio": "Cupira",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 1º, § 2º As contratações realizadas no âmbito das repartições públicas sediadas no exterior obedecerão às peculiaridades locais e aos princípios básicos estabelecidos nesta Lei, na forma de regulamentação específica a ser editada por ministro de Estado.",
+      "valor_estimado": 120000.0,
+      "data_publicacao": "2026-12-28T09:55:45",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/10191799000102/1/000091/2026",
+      "link_origem": "https://bnccompras.com/DirectBuy/DirectBuyView?param1=[gkz]w96ozY520W_oR8orhehBAPJGfRm74idVkSbK9WbkUjkFWKvk78Py5zphyMSAgW8Q0spj3pKOyRWXvhWXO9hSuXDlfcGPtH9f6DXK7RGFnwk=",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "711710b0d7b74883"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000884/2026",
+      "titulo": "Inexigibilidade 892/2026",
+      "objeto": "Contratação do artista HIGOR BONIFÁCIO  para atender ao evento “Réveillon 2026/2027”, que será realizado nos Cavaleiros, no dia 01 de janeiro de 2027 às 21:00 horas.\n\n",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 1500.0,
+      "data_publicacao": "2026-12-28T10:17:20",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000884/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "fa9b818c8a0cef64"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "75771238000110-1-000142/2026",
+      "titulo": "Inexigibilidade 25/2026",
+      "objeto": "CONTRATAÇÃO DE PROFISSIONAIS DO SETOR ARTÍSTICO: “BANDA STTAGIO FINAL”, VISANDO A REALIZAÇÃO DE SHOW NO DIA 31/12/2026, NESTA MUNICIPALIDADE EM PRAÇA PÚBLICA, PARA A COMEMORAÇÃO DO RÉVEILLON 2027",
+      "orgao": "MUNICIPIO DE KALORE",
+      "cnpj_orgao": "75771238000110",
+      "municipio": "Kaloré",
+      "uf": "PR",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 70000.0,
+      "data_publicacao": "2026-12-28T10:27:28",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/75771238000110/1/000142/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "b80186c40e6c99f2"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174168000170-1-000247/2026",
+      "titulo": "Inexigibilidade 000113/2026",
+      "objeto": "Contratação de 3 (três) funções de apresentação artística com o cantor “FABRYCIO VENTURINI”, representado pela empresa 48.438.450 ANTONIO MARCOS RODRIGUES SILVEIRA, inscrita no CNPJ sob o n. 48.438.450/0001-97, nos dias 08.01.2027, 23.01,2027 e 08.02.2027, sendo as duas primeiras apresentações às 22:30h em Itaipava e a última às 20:30h em Itaóca, com duração de 2 (duas) horas cada apresentação, como parte da programação da alta temporada de verão/carnaval 2027 de Itapemirim, por inexigibilidade",
+      "orgao": "MUNICIPIO DE ITAPEMIRIM",
+      "cnpj_orgao": "27174168000170",
+      "municipio": "Itapemirim",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, c Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias.",
+      "valor_estimado": 60000.0,
+      "data_publicacao": "2026-12-28T10:36:38",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174168000170/1/000247/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "808c2905aa9bcf49"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174168000170-1-000249/2026",
+      "titulo": "Inexigibilidade 000114/2026",
+      "objeto": "Contratação de 1 (uma) função de apresentação artística com “ANDRÉ VIOLETTE”, representado exclusivamente pela empresa Times Producoes e Estruturas LTDA, inscrita no CNPJ sob o n. 26.850.781/0001-05, para apresentação no dia 07.02.2027, às 20:30h, no palco de Itaóca, com duração de 2 (duas) horas, como parte da programação da Alta Temporada de Verão/Carnaval 2027 de Itapemirim, por inexigibilidade de licitação.",
+      "orgao": "MUNICIPIO DE ITAPEMIRIM",
+      "cnpj_orgao": "27174168000170",
+      "municipio": "Itapemirim",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, c Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias.",
+      "valor_estimado": 28000.0,
+      "data_publicacao": "2026-12-28T11:05:02",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174168000170/1/000249/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "4bbb861a7c6924e9"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174168000170-1-000250/2026",
+      "titulo": "Inexigibilidade 000115/2026",
+      "objeto": "Contratação de 1 (uma) função de apresentação artística com o cantor “JULIANO COUTO”, representado pela empresa JC Eventos LTDA, inscrita no CNPJ sob o n. 27.735.882/0001-90, no dia 07.02.2027, às 22:30h, no palco de Itaóca, com duração de 2 (duas) horas, como parte da programação da alta temporada de verão 2027 de Itapemirim, notadamente, no carnaval, por inexigibilidade de licitação.",
+      "orgao": "MUNICIPIO DE ITAPEMIRIM",
+      "cnpj_orgao": "27174168000170",
+      "municipio": "Itapemirim",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, c Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias.",
+      "valor_estimado": 35000.0,
+      "data_publicacao": "2026-12-28T11:17:32",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174168000170/1/000250/2026",
+      "link_origem": "",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "fbc24ae0d86f7fc4"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29172475000147-1-000396/2026",
+      "titulo": "Inexigibilidade 268/2026",
+      "objeto": "1 (uma) apresentação de SANDRO MARTINS, dia 30 de DEZEMBRO de 2026, no PRÉ REVEILLÓN 2027, na Ilha das Cobras – Paraty/RJ",
+      "orgao": "MUNICIPIO DE PARATI",
+      "cnpj_orgao": "29172475000147",
+      "municipio": "Paraty",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 25000.0,
+      "data_publicacao": "2026-12-28T12:13:52",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29172475000147/1/000396/2026",
+      "link_origem": "https://www.paraty.rj.gov.br/API/Areas/Admin/Conteudo/Documento/15122026195040917.pdf",
+      "score": 16,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "2a894d3bd99a67ab"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "92963560000160-1-001696/2026",
+      "titulo": "Inexigibilidade 1265/2026",
+      "objeto": "Patrocinio exclusivo do PATROCINADOR ao evento Descida da Borges - Mostra de Sambas 2027, durante o mes de janeiro de 2027, a ser realizado nos dias 08 e 15 de janeiro do ano de 2027",
+      "orgao": "MUNICIPIO DE PORTO ALEGRE",
+      "cnpj_orgao": "92963560000160",
+      "municipio": "Porto Alegre",
+      "uf": "RS",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 95384.48,
+      "data_publicacao": "2026-12-28T10:03:19",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/92963560000160/1/001696/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "87a3713e54d8ea83"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27165562000141-1-000138/2026",
+      "titulo": "Inexigibilidade 000068/2026",
+      "objeto": "Show do CountryBeat.",
+      "orgao": "MUNICIPIO DE AFONSO CLAUDIO",
+      "cnpj_orgao": "27165562000141",
+      "municipio": "Afonso Cláudio",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 280000.0,
+      "data_publicacao": "2026-12-28T10:08:07",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27165562000141/1/000138/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "c14c4fce6421d0b7"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "27174168000170-1-000246/2026",
+      "titulo": "Inexigibilidade 000112/2026",
+      "objeto": "Contratação de 3 (três) funções de apresentação artística com o grupo “SIMPLICIDADE DO SAMBA”, representado exclusivamente pela empresa JOSE MARIA DE JESUS DA SILVA LTDA, inscrita no CNPJ sob o n. 40.592.673/0001-00 sendo a primeira apresentação no dia 10.01.2027, no trio elétrico, às 16h, a segunda apresentação no dia 23.01.2027, no palco de Itaipava, às 20:30h e a terceira apresentação no dia 05.02.2027, no bloco Urubu na Chapa, às 22h, na Vila de Itapemirim, como parte da programação de Alta",
+      "orgao": "MUNICIPIO DE ITAPEMIRIM",
+      "cnpj_orgao": "27174168000170",
+      "municipio": "Itapemirim",
+      "uf": "ES",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, III, c Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias.",
+      "valor_estimado": 54000.0,
+      "data_publicacao": "2026-12-28T10:15:30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/27174168000170/1/000246/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "4de6fe48ed39bf33"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08079774000161-1-000145/2026",
+      "titulo": "Inexigibilidade 39/2026",
+      "objeto": "Contratação de profissional do setor artístico consagrado pela crítica especializada ou pela opinião pública, denominado \" JÉSSICA ALVES”, para se apresentar em praça pública dentro da programação dos festejos Natalino “Luzes do Potengi” no dia 26 de dezembro de 2026",
+      "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+      "cnpj_orgao": "08079774000161",
+      "municipio": "São Paulo do Potengi",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 8000.0,
+      "data_publicacao": "2026-12-28T10:24:52",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08079774000161/1/000145/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "ae76e144c7bc9b46"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08349086000174-1-000160/2026",
+      "titulo": "Inexigibilidade 58/2026",
+      "objeto": "Contratação de empresa especializada para a organização e realização do 1º Festival Regional de Violeiros – Vereador José Manassés de Souza, a ser realizado no dia 19 de dezembro de 2026, na comunidade de Arapuá no Município de Felipe Guerra/RN, em conformidade com as condições, especificações e demais exigências estabelecidas no Termo de Referência e no instrumento contratual.",
+      "orgao": "MUNICIPIO DE FELIPE GUERRA",
+      "cnpj_orgao": "08349086000174",
+      "municipio": "Felipe Guerra",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 17800.0,
+      "data_publicacao": "2026-12-28T10:39:03",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08349086000174/1/000160/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "bd0e0463f9be41e7"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000885/2026",
+      "titulo": "Inexigibilidade 893/2026",
+      "objeto": "Contratação da artista 41.113.094 DANIELE DE SOUZA para atender ao evento “Natal Magia Macaé 2026”, que será realizado na Vila do Papai Noel, na praia Campista, no dia 02 de janeiro de 2027 às 21:00 horas.",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-28T10:44:36",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000885/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "b79b21d0f9435458"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08079774000161-1-000146/2026",
+      "titulo": "Inexigibilidade 36/2026",
+      "objeto": "Contratação de profissional do setor artístico consagrado pela crítica especializada ou pela opinião pública, denominado \" FERNANDA E GISLAINE”, para se apresentar em praça pública dentro da programação dos festejos Natalino “Luzes do Potengi” no dia 26 de dezembro de 2026",
+      "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+      "cnpj_orgao": "08079774000161",
+      "municipio": "São Paulo do Potengi",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 18000.0,
+      "data_publicacao": "2026-12-28T10:49:09",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08079774000161/1/000146/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "dbe12384b2b3a005"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "05853163000130-1-000491/2026",
+      "titulo": "Inexigibilidade 155/2026",
+      "objeto": "Contratação do artista visual e profissional especializado em pintura de painéis artísticos, credenciado Bianca Alves da Silva, para execução de 97,00 m² de pintura muralista em paredes, em espaço público do município de Marabá/PA.",
+      "orgao": "MUNICIPIO DE MARABA",
+      "cnpj_orgao": "05853163000130",
+      "municipio": "Marabá",
+      "uf": "PA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 21220.69,
+      "data_publicacao": "2026-12-28T10:49:23",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/05853163000130/1/000491/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "840434842480b356"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08546103000163-1-000102/2026",
+      "titulo": "Inexigibilidade 21/2026",
+      "objeto": "1.1. Contratação do Serviço Nacional de Aprendizagem Comercial - SENAC, integrante do Sistema “S”, para a execução de serviços de capacitação destinados à população do Município de Baraúna, no âmbito de parceria institucional, visando à promoção da empregabilidade, geração de renda, inclusão social e melhoria dos serviços públicos na área de assistência social, atendendo as necessidades das Secretarias Municipais de Assistência Social, Educação e Saúde, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+      "orgao": "MUNICIPIO DE BARAUNA",
+      "cnpj_orgao": "08546103000163",
+      "municipio": "Baraúna",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 53327.82,
+      "data_publicacao": "2026-12-28T11:05:31",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08546103000163/1/000102/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "0052961b8444bf18"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "80888688000127-1-000080/2026",
+      "titulo": "Inexigibilidade 17/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE TREINAMENTO E CAPACITAÇÃO PRESENCIAL EM CADASTRO ÚNICO PARA PROGRAMAS SOCIAIS DO GOVERNO FEDERAL (CADÚNICO) E PROGRAMA BOLSA FAMÍLIA, COM CARGA HORÁRIA TOTAL DE 32 (TRINTA E DUAS) HORAS, DISTRIBUÍDAS EM 04 (QUATRO) ENCONTROS CONSECUTIVOS, ABRANGENDO 03 (TRÊS) MÓDULOS TEMÁTICOS, INCLUINDO FORNECIMENTO DE MATERIAL DE APOIO, REALIZAÇÃO DE DIAGNÓSTICO E ANÁLISE DE DADOS E INDICADORES MUNICIPAIS, ORIENTAÇÃO TÉCNICA À GESTÃO LOCAL E ELABORAÇÃO DE PLANO DE AÇÃO, CONFORME ESPECIFICAÇÕES, CONDIÇÕES E DEMAIS INFORMAÇÕES CONSTANTES NA PROPOSTA APRESENTADA",
+      "orgao": "MUNICIPIO DE LUIZIANA",
+      "cnpj_orgao": "80888688000127",
+      "municipio": "Luiziana",
+      "uf": "PR",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 11200.0,
+      "data_publicacao": "2026-12-28T11:10:47",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/80888688000127/1/000080/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "855350a9ac7bf1f3"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "82814575000102-1-000191/2026",
+      "titulo": "Inexigibilidade IL 80/2026",
+      "objeto": "Contratação de pessoa jurídica do setor artístico para realização de 04 (quatro) apresentações presenciais da esquete teatral educativa “O Que os Olhos Não Veem”, do Grupo Teatral Piliquinha, com temática voltada à prevenção ao uso de drogas e à conscientização sobre seus impactos, destinadas aos estudantes do 2º ao 4º ano do ensino fundamental da rede municipal de ensino de Ipumirim/SC.",
+      "orgao": "MUNICIPIO DE IPUMIRIM",
+      "cnpj_orgao": "82814575000102",
+      "municipio": "Ipumirim",
+      "uf": "SC",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 4800.0,
+      "data_publicacao": "2026-12-28T11:14:22",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/82814575000102/1/000191/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "6b3fb56c4fa350d0"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29115474000160-1-000886/2026",
+      "titulo": "Inexigibilidade 894/2026",
+      "objeto": "Contratação da artista 41.113.094 DANIELE DE SOUZA para atender ao evento “Natal Magia Macaé 2026”, que será realizado na Vila do Papai Noel, na Praia Campista, no dia 02 de janeiro de 2027 às 22:00 horas",
+      "orgao": "MUNICIPIO DE MACAE",
+      "cnpj_orgao": "29115474000160",
+      "municipio": "Macaé",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
+      "valor_estimado": 6000.0,
+      "data_publicacao": "2026-12-28T11:21:54",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000886/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "e1f84f1c4668bea9"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29172475000147-1-000395/2026",
+      "titulo": "Inexigibilidade 262/2026",
+      "objeto": "O presente instrumento tem por objeto a contratação mediante inexigibilidade para 1 (uma) apresentação do CANTOR LUÍS PEREQUÊ na FESTA CAIÇARA, dia 12 de dezembro de 2026, no bairro Trindade – Paraty/RJ.",
+      "orgao": "MUNICIPIO DE PARATI",
+      "cnpj_orgao": "29172475000147",
+      "municipio": "Paraty",
+      "uf": "RJ",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 12000.0,
+      "data_publicacao": "2026-12-28T11:26:45",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29172475000147/1/000395/2026",
+      "link_origem": "https://www.paraty.rj.gov.br/API/Areas/Admin/Conteudo/Documento/15122026195040917.pdf",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "12b8c7f66b69cbf4"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "13927801002869-1-000063/2026",
+      "titulo": "Inexigibilidade 63/2026",
+      "objeto": "PROMOVER O FORTALECIMENTO DO SETOR AUDIVISUAL",
+      "orgao": "MUNICIPIO DE SALVADOR",
+      "cnpj_orgao": "13927801002869",
+      "municipio": "Salvador",
+      "uf": "BA",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 30000.0,
+      "data_publicacao": "2026-12-28T11:29:07",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/13927801002869/1/000063/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "309f65cb45e41c35"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "06554208000139-1-000068/2026",
+      "titulo": "Inexigibilidade AD 008/2026/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE BENS PERMANENTES, A SABER, MOBILIÁRIOS ESCOLARES EM RESINA, MOBILIÁRIOS ESCOLARES EM MDF, MOBILIÁRIOS EDUCATIVOS E RECREATIVOS, CADEIRAS CORPORATIVAS, MÓVEIS (ARMÁRIOS, MESAS, ESTANTES E AFINS), MESA E CADEIRA EM PLÁSTICO E BRINQUEDO AUTORREGULATÓRIO, PARA ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE JOAQUIM PIRES - PI.",
+      "orgao": "MUNICIPIO DE JOAQUIM PIRES",
+      "cnpj_orgao": "06554208000139",
+      "municipio": "Joaquim Pires",
+      "uf": "PI",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 185395.6,
+      "data_publicacao": "2026-12-28T11:33:40",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/06554208000139/1/000068/2026",
+      "link_origem": "http://www.joaquimpirescontrata.com.br",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "46f78f00ae7e7ff1"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "11508942000100-1-005806/2026",
+      "titulo": "Inexigibilidade 6201.5838/2026",
+      "objeto": "MATEUS E CATIRINA - APRESENTADOR (ES), DIA 25/12/2026, CAIS DO ALFANDEGA CICLO NATALINO 2026 / POLOS. SOB O SAC 1274133/ 2026 E TERMO INEX 6615 / 2026 GGACF / FCCR. SEI: 17.011823/2026-29",
+      "orgao": "FUNDACAO DE CULTURA CIDADE DO RECIFE",
+      "cnpj_orgao": "11508942000100",
+      "municipio": "Recife",
+      "uf": "PE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 11440.0,
+      "data_publicacao": "2026-12-28T11:58:41",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/11508942000100/1/005806/2026",
+      "link_origem": "http://portaldecompras.recife.pe.gov.br/",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "d2a9f258bcecb2a8"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "07598675000123-1-000053/2026",
+      "titulo": "Dispensa 1412.001/2026",
+      "objeto": "AQUISIÇÃO DE INSTRUMENTOS MUSICAIS DESTINADOS AO DESENVOLVIMENTO DE ATIVIDADES ARTÍSTICAS, CULTURAIS E DE FORMAÇÃO MUSICAL, VISANDO ATENDER ÀS AÇÕES E AOS PROJETOS CULTURAIS PROMOVIDOS PELA SECRETARIA MUNICIPAL DE CULTURA E TURISMO DO MUNICÍPIO DE MORAÚJO/CE, NO ÂMBITO DA POLÍTICA NACIONAL ALDIR BLANC DE FOMENTO À CULTURA (PNAB), INSTITUÍDA PELA LEI FEDERAL Nº 14.399/2022, COM A FINALIDADE DE INCENTIVAR A PRODUÇÃO CULTURAL, DEMOCRATIZAR O ACESSO À CULTURA E FORTALECER AS MANIFESTAÇÕES ARTÍSTICAS E CULTURAIS LOCAIS",
+      "orgao": "MUNICIPIO DE MORAUJO",
+      "cnpj_orgao": "07598675000123",
+      "municipio": "Moraújo",
+      "uf": "CE",
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+      "valor_estimado": 28643.75,
+      "data_publicacao": "2026-12-28T08:44:57",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/07598675000123/1/000053/2026",
+      "link_origem": "",
+      "score": 27,
+      "categoria": "FOMENTO_CULTURAL",
+      "genero_alvo": false,
+      "hits": {
+        "A": [],
+        "B": [],
+        "C": [
+          "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
+          "\\baldir blanc\\b",
+          "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b"
+        ],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "9b8236d13e568115"
     }
   ]
 }
