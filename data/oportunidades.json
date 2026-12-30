@@ -1,7 +1,44 @@
 {
-  "gerado_em": "2026-12-29T18:27:14",
-  "total_brutos": 442,
-  "total_aprovados": 128,
-  "total_novos": 0,
-  "oportunidades": []
+  "gerado_em": "2026-12-30T01:48:03",
+  "total_brutos": 823,
+  "total_aprovados": 215,
+  "total_novos": 1,
+  "oportunidades": [
+    {
+      "fonte": "pncp_search",
+      "id_externo": "18295287000190-1-000054/2026",
+      "titulo": "Edital de Chamamento Público nº 0006/2026",
+      "objeto": "Credenciamento de profissionais do setor artístico e cultural, incluindo artistas individuais, duplas, trios, grupos musicais, bandas, DJs, locutores, animadores, escolas de samba, grupos típicos e demais atrações culturais, para realização de apresentações e serviços artísticos em eventos, festividades, projetos e ações promovidos pelo Município de Acaiaca/MG, conforme demanda da Administração e condições estabelecidas no edital e seus anexos.",
+      "orgao": "MUNICIPIO DE ACAIACA",
+      "cnpj_orgao": "18295287000190",
+      "municipio": "Acaiaca",
+      "uf": "MG",
+      "modalidade": "Credenciamento",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-29T22:46:43.940337587",
+      "data_abertura": "",
+      "data_limite": "2027-12-29T23:59:59",
+      "link": "https://pncp.gov.br/compras/18295287000190/2026/54",
+      "link_origem": "",
+      "score": 37,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
+          "\\bservico(s)? (artistico|artisticos|de sonorizacao artistica)"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [
+          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
+        ],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "6308fe6130695a05"
+    }
+  ]
 }
