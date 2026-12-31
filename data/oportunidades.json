@@ -1,185 +1,27 @@
 {
-  "gerado_em": "2026-12-30T18:12:42",
-  "total_brutos": 940,
-  "total_aprovados": 155,
-  "total_novos": 9,
+  "gerado_em": "2026-12-31T01:32:09",
+  "total_brutos": 783,
+  "total_aprovados": 108,
+  "total_novos": 1,
   "oportunidades": [
     {
       "fonte": "pncp",
-      "id_externo": "04104816000116-1-000346/2026",
-      "titulo": "Inexigibilidade 13589/2026",
-      "objeto": "Instalação de Forro / Peça Decorativa de Gesso - Teto / Parede",
-      "orgao": "MUNICIPIO DE ARIQUEMES",
-      "cnpj_orgao": "04104816000116",
-      "municipio": "Ariquemes",
-      "uf": "RO",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
-      "valor_estimado": 8000.0,
-      "data_publicacao": "2026-12-28T12:29:15",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/04104816000116/1/000346/2026",
-      "link_origem": "",
-      "score": 18,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": true,
-      "hits": {
-        "A": [
-          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "c82235f3594c8547"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "93845519000151-1-000302/2026",
-      "titulo": "Inexigibilidade 22/2026",
-      "objeto": "CONTRATAÇÃO DE APRESENTAÇÃO ARTÍSTICA E SHOW NATALINO DO GRUPO TCHÊ GURI, PARA O EVENTO NATAL DA FAMÍLIA.",
-      "orgao": "MUNICIPIO DE PORTO MAUA",
-      "cnpj_orgao": "93845519000151",
-      "municipio": "Porto Mauá",
-      "uf": "RS",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 33650.0,
-      "data_publicacao": "2026-12-28T12:29:57",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/93845519000151/1/000302/2026",
-      "link_origem": "",
-      "score": 24,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)",
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "eca81a1127fd12c7"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "29172475000147-1-000397/2026",
-      "titulo": "Inexigibilidade 274/2026",
-      "objeto": "1 (uma) apresentação da BANDA FIRST CLASS, dia 31 de DEZEMBRO de 2026, no REVEILLÓN 2027, na Ilha das Cobras – Paraty/RJ",
-      "orgao": "MUNICIPIO DE PARATI",
-      "cnpj_orgao": "29172475000147",
-      "municipio": "Paraty",
-      "uf": "RJ",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 65000.0,
-      "data_publicacao": "2026-12-28T12:44:27",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/29172475000147/1/000397/2026",
-      "link_origem": "https://www.paraty.rj.gov.br/API/Areas/Admin/Conteudo/Documento/21122026194346142.pdf",
-      "score": 16,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [
-          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
-        ],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "ea19defadc1f69ba"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "29115474000160-1-000888/2026",
-      "titulo": "Inexigibilidade 896/2026",
-      "objeto": "Contratação do artista 66.693.809 CARLOS HENRIQUES GENASIO DE SOUZA para atender ao evento “Natal Magia Macaé 2026”, que será realizado na Vila do Papai Noel, na Praia Campista, no dia 03 de janeiro de 2027 às 16:00 horas.",
-      "orgao": "MUNICIPIO DE MACAE",
-      "cnpj_orgao": "29115474000160",
-      "municipio": "Macaé",
-      "uf": "RJ",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, IV Inexigibilidade de Licitação: objetos que devam ou possam ser contratados por meio de credenciamento",
-      "valor_estimado": 2400.0,
-      "data_publicacao": "2026-12-28T12:42:45",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/29115474000160/1/000888/2026",
-      "link_origem": "",
-      "score": 12,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "ac31672a5900b358"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "08029275000160-1-000180/2026",
-      "titulo": "Inexigibilidade IN0171/2026",
-      "objeto": "NECESSIDADE DE CONTRATAÇÃO DE ESTABELECIMENTOS HOTELEIROS LOCALIZADOS NA REGIÃO METROPOLITANA DE ARACAJU/SE, DEVIDAMENTE REGULARIZADOS E APTOS À PRESTAÇÃO DE SERVIÇOS DE HOSPEDAGEM, INCLUINDO DIÁRIAS EM APARTAMENTOS INDIVIDUAIS, DUPLOS E DEMAIS CONFIGURAÇÕES DISPONÍVEIS, COM FORNECIMENTO DE SERVIÇOS E INFRAESTRUTURA NECESSÁRIOS AO ADEQUADO ACOLHIMENTO DOS HÓSPEDES, VISANDO ATENDER ÀS DEMANDAS INSTITUCIONAIS, ADMINISTRATIVAS, CULTURAIS E TURÍSTICAS DO MUNICÍPIO DE SÃO CRISTÓVÃO/SE, PARA ARTISTAS QUE SE APRESENTARÃO NO 41° FESTIVAL DE ARTES DE SÃO CRISTÓVÃO - FASC 2026, ENTRE OS DIAS 20/11/2026 A 23/11/2026, CENTRO HISTÓRICO, NESTE MUNICÍPIO, EM ATENDIMENTO ÀS NECESSIDADES DA ADMINISTRAÇÃO DIRETA E INDIRETA DO PODER EXECUTIVO DO MUNICÍPIO DE SÃO CRISTÓVÃO/SE, POR INTERMÉDIO DA FUNDAÇÃO MUNICIPAL DO PATRIMÔNIO E DA CULTURA “JOÃO BEBE ÁGUA” - FUMPAC, DECORRENTE DO PROCESSO Nº 2026.0016.000000752-1, POR INEXIGIBILIDADE, ASSIM DEFINIDO PELA LEI Nº 14.133/2021.",
-      "orgao": "FUNDACAO MUNICIPAL DE CULTURA E TURISMO JOAO BEBE AGUA",
-      "cnpj_orgao": "08029275000160",
-      "municipio": "São Cristóvão",
-      "uf": "SE",
-      "modalidade": "Inexigibilidade",
-      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
-      "valor_estimado": 68603.06,
-      "data_publicacao": "2026-12-28T12:42:56",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/08029275000160/1/000180/2026",
-      "link_origem": "https://compras.saocristovao.se.gov.br/publico/WKF.aspx?code=FUMPAC-IN0171/2026&validation=2132",
-      "score": 12,
-      "categoria": "INEXIGIBILIDADE_ART74",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bempresario exclusivo\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "2cab938829b1f77f"
-    },
-    {
-      "fonte": "pncp_search",
       "id_externo": "18295287000190-1-000055/2026",
-      "titulo": "Edital de Chamamento Público nº 6 | Processo 113/2026",
+      "titulo": "Credenciamento 6 | Processo 113/2026",
       "objeto": "Credenciamento de Artistas  Bandas  Grupos Folcloricos  Duplas Sertanejas e qualquer outro artista de forma diversa  nos termos da tabela abaixo  conforme condicoes e exigencias estabelecidas.",
       "orgao": "MUNICIPIO DE ACAIACA",
       "cnpj_orgao": "18295287000190",
       "municipio": "Acaiaca",
       "uf": "MG",
       "modalidade": "Credenciamento",
-      "amparo_legal": "",
-      "valor_estimado": null,
-      "data_publicacao": "2026-12-30T10:27:58.769695855",
-      "data_abertura": "",
-      "data_limite": "2027-12-29T16:00",
-      "link": "https://pncp.gov.br/compras/18295287000190/2026/55",
-      "link_origem": "",
-      "score": 51,
+      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
+      "valor_estimado": 1005000.0,
+      "data_publicacao": "2026-12-30T10:27:58",
+      "data_abertura": "2026-12-29T07:00:00",
+      "data_limite": "2027-12-29T16:00:00",
+      "link": "https://pncp.gov.br/app/editais/18295287000190/1/000055/2026",
+      "link_origem": " ",
+      "score": 42,
       "categoria": "CREDENCIAMENTO_ART79",
       "genero_alvo": true,
       "hits": {
@@ -189,113 +31,11 @@
           "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
         ],
         "B": [],
-        "C": [
-          "\\bchamamento publico\\b.{0,60}\\b(cultur|artist|music)"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "74bfd1741ef713af"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "18295287000190-1-000054/2026",
-      "titulo": "Credenciamento 0006/2026",
-      "objeto": "Credenciamento de profissionais do setor artístico e cultural, incluindo artistas individuais, duplas, trios, grupos musicais, bandas, DJs, locutores, animadores, escolas de samba, grupos típicos e demais atrações culturais, para realização de apresentações e serviços artísticos em eventos, festividades, projetos e ações promovidos pelo Município de Acaiaca/MG, conforme demanda da Administração e condições estabelecidas no edital e seus anexos.",
-      "orgao": "MUNICIPIO DE ACAIACA",
-      "cnpj_orgao": "18295287000190",
-      "municipio": "Acaiaca",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 1005000.0,
-      "data_publicacao": "2026-12-29T22:46:43",
-      "data_abertura": "2026-12-29T00:00:00",
-      "data_limite": "2027-12-29T23:59:59",
-      "link": "https://pncp.gov.br/app/editais/18295287000190/1/000054/2026",
-      "link_origem": "https://app2.ammlicita.org.br/pesquisa/122938",
-      "score": 28,
-      "categoria": "CREDENCIAMENTO_ART79",
-      "genero_alvo": false,
-      "hits": {
-        "A": [
-          "\\bgrupo(s)? (musical|musicais|artistico|artisticos)\\b",
-          "\\bservico(s)? (artistico|artisticos|de sonorizacao artistica)"
-        ],
-        "B": [
-          "\\bfestividade(s)?\\b"
-        ],
         "C": [],
         "NEG": []
       },
       "trecho": "",
-      "uid": "28604e27b801a000"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "13743760000130-1-000163/2026",
-      "titulo": "Dispensa 0153/2026",
-      "objeto": "TERMO DE HOMOLOGAÇÃO DA DISPENSA DE ELETRÔNICA N° 0153/2026- OBJETO: Contratação de empresa especializada para o fornecimento de forro e revestimento de piso, visando à revitalização e adequação do espaço físico destinado ao funcionamento da Biblioteca Municipal Dr. Guilherme Marback, no Município de Itambé-BA, custeada com recursos da Política Nacional Aldir Blanc de Fomento à Cultura (PNAB).",
-      "orgao": "MUNICIPIO DE ITAMBE",
-      "cnpj_orgao": "13743760000130",
-      "municipio": "Itambé",
-      "uf": "BA",
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-      "valor_estimado": 42661.0,
-      "data_publicacao": "2026-12-28T10:33:41",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/13743760000130/1/000163/2026",
-      "link_origem": "",
-      "score": 45,
-      "categoria": "FOMENTO_CULTURAL",
-      "genero_alvo": true,
-      "hits": {
-        "A": [
-          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
-        ],
-        "B": [],
-        "C": [
-          "\\bpnab\\b|\\bpolitica nacional aldir blanc\\b",
-          "\\baldir blanc\\b",
-          "\\bedital de fomento\\b|\\bfomento (cultural|a cultura|as artes)\\b"
-        ],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "654e533f0f2ce04c"
-    },
-    {
-      "fonte": "pncp",
-      "id_externo": "11097292000149-1-000127/2026",
-      "titulo": "Dispensa 73/2026",
-      "objeto": "REMOÇÃO E SUBSTITUIÇÃO DE FORRO DE PVC DA CASA DA CULTURA DO MUNICÍPIO DE LIMOEIRO–PE.",
-      "orgao": "MUNICIPIO DE LIMOEIRO",
-      "cnpj_orgao": "11097292000149",
-      "municipio": "Limoeiro",
-      "uf": "PE",
-      "modalidade": "Dispensa",
-      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-      "valor_estimado": 28561.5,
-      "data_publicacao": "2026-12-28T10:16:35",
-      "data_abertura": "",
-      "data_limite": "",
-      "link": "https://pncp.gov.br/app/editais/11097292000149/1/000127/2026",
-      "link_origem": "",
-      "score": 18,
-      "categoria": "DISPENSA",
-      "genero_alvo": true,
-      "hits": {
-        "A": [
-          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
-        ],
-        "B": [],
-        "C": [],
-        "NEG": []
-      },
-      "trecho": "",
-      "uid": "cec2a13e09a855e8"
+      "uid": "648b329304fd6736"
     }
   ]
 }
