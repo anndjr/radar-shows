@@ -1,41 +1,376 @@
 {
-  "gerado_em": "2026-12-31T01:32:09",
-  "total_brutos": 783,
-  "total_aprovados": 108,
-  "total_novos": 1,
+  "gerado_em": "2026-12-31T18:20:32",
+  "total_brutos": 1267,
+  "total_aprovados": 213,
+  "total_novos": 11,
   "oportunidades": [
     {
       "fonte": "pncp",
-      "id_externo": "18295287000190-1-000055/2026",
-      "titulo": "Credenciamento 6 | Processo 113/2026",
-      "objeto": "Credenciamento de Artistas  Bandas  Grupos Folcloricos  Duplas Sertanejas e qualquer outro artista de forma diversa  nos termos da tabela abaixo  conforme condicoes e exigencias estabelecidas.",
-      "orgao": "MUNICIPIO DE ACAIACA",
-      "cnpj_orgao": "18295287000190",
-      "municipio": "Acaiaca",
-      "uf": "MG",
-      "modalidade": "Credenciamento",
-      "amparo_legal": "Lei 14.133/2021, Art. 79, I Credenciamento: na hipótese de contratação paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas.",
-      "valor_estimado": 1005000.0,
-      "data_publicacao": "2026-12-30T10:27:58",
-      "data_abertura": "2026-12-29T07:00:00",
-      "data_limite": "2027-12-29T16:00:00",
-      "link": "https://pncp.gov.br/app/editais/18295287000190/1/000055/2026",
-      "link_origem": " ",
-      "score": 42,
-      "categoria": "CREDENCIAMENTO_ART79",
+      "id_externo": "08883969000160-1-000025/2026",
+      "titulo": "Inexigibilidade 24/2026",
+      "objeto": "CONTRATAÇÃO DE ATRAÇÃO ARTÍSTICA MUSICAL DA FORRÓ DE FRONT COM DURAÇÃO DE 2H00M DE SHOW PARA AS FESTIVIDADES NATAL E LUZ E COMEMORAÇÃO DOS 62 ANOS DO MUNICÍPIO QUE SERÁ REALIZADO EM PRAÇA PÚBLICA DIA 20 DE DEZEMBRO DE 2026 NA SEDE DESTE MUNICÍPIO DE IMACULADA/PB",
+      "orgao": "MUNICIPIO DE IMACULADA",
+      "cnpj_orgao": "08883969000160",
+      "municipio": "Imaculada",
+      "uf": "PB",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 60000.0,
+      "data_publicacao": "2026-12-28T12:53:30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08883969000160/1/000025/2026",
+      "link_origem": "",
+      "score": 58,
+      "categoria": "INEXIGIBILIDADE_ART74",
       "genero_alvo": true,
       "hits": {
         "A": [
-          "\\bdupla(s)? sertaneja(s)?\\b",
-          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\batrac(ao|oes) (artistica|artisticas|musical|musicais|nacional|nacionais|regional|regionais)",
+          "\\bempresario exclusivo\\b",
+          "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "452ddd811bfc787a"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/3157005/2026-12-28/d48bc267cb5e46bb55007a351955db3f18f34e3b.txt",
+      "titulo": "DOM Salinas/MG 2026-12-28",
+      "objeto": "CHAMADA  PÚBLICA  Nº.  016/2026 -\n\nJoaquim Neres Xavier Dias – Prefeito Municipal\nSalinas/MG, 08 de outubro de 2026. Cledson Pereira – Agente de Contratação\n\nFUNDAÇÃO MUNICIPAL DE CULTURA DE SALINAS\n\nCONTRATO Nº. 004/2026 - PROCESSO Nº. 005/2026 - INEXIGIBILIDADE Nº. 004/2026\nObjeto: contratação da atração “MAGNATA DO FORRÓ” para apresentação de show musical  no evento\n“FESTA DO POVOADO DE BARRA DO RIO” a ser realizado no dia 17 de outubro de 2026, no Povoado de Barra\ndo Rio, em Salinas/MG. Contratada: 62.084.859 JOELIO FRANCISCO SOARES, inscrita no CNPJ n°.\n62.084.859/0001-83. Valor total: R$ 1.200,00. Vigência: 30/12/2026.\n\nSalinas/MG, 16 de outubro de 2026. Cledson Pereira – Agente de Contratação",
+      "orgao": "Salinas",
+      "cnpj_orgao": "",
+      "municipio": "Salinas",
+      "uf": "MG",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-28",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/3157005/2026-12-28/d48bc267cb5e46bb55007a351955db3f18f34e3b.pdf",
+      "link_origem": "",
+      "score": 54,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": true,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
           "\\b(sertanej|forro|piseiro|arrocha|moda de viola|musica de raiz)\\w*\\b"
         ],
         "B": [],
         "C": [],
         "NEG": []
       },
+      "trecho": "CHAMADA  PÚBLICA  Nº.  016/2026 -\n\nJoaquim Neres Xavier Dias – Prefeito Municipal\nSalinas/MG, 08 de outubro de 2026. Cledson Pereira – Agente de Contratação\n\nFUNDAÇÃO MUNICIPAL DE CULTURA DE SALINAS\n\nCONTRATO Nº. 004/2026 - PROCESSO Nº. 005/2026 - INEXIGIBILIDADE Nº. 004/2026\nObjeto: contratação da atração “MAGNATA DO FORRÓ” para apresentação de show musical  no evento\n“FESTA DO POVOADO DE BARRA DO RIO” a ser realizado no dia 17 de outubro de 2026, no Povoado de Barra\ndo Rio, em Salinas/MG. Contratada: 62.084.859 JOELIO FRANCISCO SOARES, inscrita no CNPJ n°.\n62.084.859/0001-83. Valor total: R$ 1.200,00. Vigência: 30/12/2026.\n\nSalinas/MG, 16 de outubro de 2026. Cledson Pereira – Agente de Contratação",
+      "uid": "34409bcb27f71a84"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08184442000147-1-000056/2026",
+      "titulo": "Inexigibilidade 48/2026",
+      "objeto": "Contratação de Show Bonde do Gragra, para apresentação nas festividades do Réveillon 2027 do Município de Guamaré/RN, dia 31 de dezembro de 2026, com 2:00hs de duração na Orla do Rio Aratuá do Município de Guamaré.",
+      "orgao": "MUNICIPIO DE GUAMARE",
+      "cnpj_orgao": "08184442000147",
+      "municipio": "Guamaré",
+      "uf": "RN",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 80000.0,
+      "data_publicacao": "2026-12-28T12:48:43",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08184442000147/1/000056/2026",
+      "link_origem": "",
+      "score": 32,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)",
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b",
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
       "trecho": "",
-      "uid": "648b329304fd6736"
+      "uid": "a9484f7d4a3eb7eb"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/4117453/2026-12-30/a25b0897344d12110ab225702ef57d771d97d0e9.txt",
+      "titulo": "DOM Ouro Verde do Oeste/PR 2026-12-30",
+      "objeto": "COMUNICAÇÃO DOS \nSERVIDORES E O \nATENDIMENTO AO PÚBLICO. A \nFORMA DE CONTRATAÇÃO SE \nJUSTIFICA PELA NATUREZA \nCONTÍNUA DO SERVIÇO AO \nLONGO DO EXERCÍCIO.\n\nALTA\n\nABERTURA DA REQUISIÇÃO JUNHO 2027 - PUBLICAÇÃO DO EDITAL JULHO\n01 ESPORTE, \n\nCULTURA, \nEVENTOS E \nTURISMO\n\nINEXIGIBILIDADE \n/ CONTRATO\n\nSHOW MUSICAL A \nREALIZAR-SE NA 5ª \nEXPO OURO\n\n1. SHOW MUSICAL\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n100.000,00\n\n2. SHOW MUSICAL\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n200.000,00\n\nELEMENTO DE DESPESA: \n3.3.90.39\n\nFONTE DE RECURSOS: \n0000 - RECURSOS \nORDINÁRIOS (LIVRES);\n\nR$ 300.000,00 GARANTIR A PROGRAMAÇÃO \nCULTURAL DO EVENTO, \nATRAINDO PÚBLICO E \nMOVIMENTANDO O TURISMO E \nA ECONOMIA LOCAL.\n\nMÉDIA\n\n\n\n02 AGRICULTURA, \nPECUÁRIA TRANSPORTE.\n\nMÉDIA\n\n\n\nVALOR UNITÁRIO: R$ 416,67\n\n5. PRODUTOS EQUIPAMENTOS \nDE CONTENÇÃO\nQUANTIDADE: 6\nVALOR UNITÁRIO: R$ 416,67\n\n6. PRODUTOS ITENS \nCOMPLEMENTARES / APOIO\nQUANTIDADE: 6\nVALOR UNITÁRIO: R$ 416,67\n\n04 ESPORTE, \nCULTURA, \nEVENTOS E \nTURISMO\n\nINEXIGIBILIDADE \n/ CONTRATO\n\nCONTRATAÇÃO DE \nSHOW MUSICAL, A \nREALIZAR-SE NO DIA \n31 DE DEZEMBRO DE \n2027, NO EVENTO DE \nRÉVEILLON\n\n1. SHOW MUSICAL - EVENTO \nRÉVEILLON\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n100.000,00\n\nELEMENTO DE DESPESA: \n3.3.90.39\n\nFONTE DE RECURSOS: \n0000 - RECURSOS \nORDINÁRIOS (LIVRES);\nPOSSIBILIDADE DE \nCONVÊNIO COM O \nGOVERNO ESTADUAL\n\nR$ 100.000,00 REALIZAR A TRADICIONAL \nCELEBRAÇÃO DE FIM DE ANO, \nATRAINDO PÚBLICO E \nFORTALECENDO",
+      "orgao": "Ouro Verde do Oeste",
+      "cnpj_orgao": "",
+      "municipio": "Ouro Verde do Oeste",
+      "uf": "PR",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/4117453/2026-12-30/a25b0897344d12110ab225702ef57d771d97d0e9.pdf",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "COMUNICAÇÃO DOS \nSERVIDORES E O \nATENDIMENTO AO PÚBLICO. A \nFORMA DE CONTRATAÇÃO SE \nJUSTIFICA PELA NATUREZA \nCONTÍNUA DO SERVIÇO AO \nLONGO DO EXERCÍCIO.\n\nALTA\n\nABERTURA DA REQUISIÇÃO JUNHO 2027 - PUBLICAÇÃO DO EDITAL JULHO\n01 ESPORTE, \n\nCULTURA, \nEVENTOS E \nTURISMO\n\nINEXIGIBILIDADE \n/ CONTRATO\n\nSHOW MUSICAL A \nREALIZAR-SE NA 5ª \nEXPO OURO\n\n1. SHOW MUSICAL\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n100.000,00\n\n2. SHOW MUSICAL\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n200.000,00\n\nELEMENTO DE DESPESA: \n3.3.90.39\n\nFONTE DE RECURSOS: \n0000 - RECURSOS \nORDINÁRIOS (LIVRES);\n\nR$ 300.000,00 GARANTIR A PROGRAMAÇÃO \nCULTURAL DO EVENTO, \nATRAINDO PÚBLICO E \nMOVIMENTANDO O TURISMO E \nA ECONOMIA LOCAL.\n\nMÉDIA\n\n\n\n02 AGRICULTURA, \nPECUÁRIA TRANSPORTE.\n\nMÉDIA\n\n\n\nVALOR UNITÁRIO: R$ 416,67\n\n5. PRODUTOS EQUIPAMENTOS \nDE CONTENÇÃO\nQUANTIDADE: 6\nVALOR UNITÁRIO: R$ 416,67\n\n6. PRODUTOS ITENS \nCOMPLEMENTARES / APOIO\nQUANTIDADE: 6\nVALOR UNITÁRIO: R$ 416,67\n\n04 ESPORTE, \nCULTURA, \nEVENTOS E \nTURISMO\n\nINEXIGIBILIDADE \n/ CONTRATO\n\nCONTRATAÇÃO DE \nSHOW MUSICAL, A \nREALIZAR-SE NO DIA \n31 DE DEZEMBRO DE \n2027, NO EVENTO DE \nRÉVEILLON\n\n1. SHOW MUSICAL - EVENTO \nRÉVEILLON\nQUANTIDADE: 1\nVALOR UNITÁRIO: R$ \n100.000,00\n\nELEMENTO DE DESPESA: \n3.3.90.39\n\nFONTE DE RECURSOS: \n0000 - RECURSOS \nORDINÁRIOS (LIVRES);\nPOSSIBILIDADE DE \nCONVÊNIO COM O \nGOVERNO ESTADUAL\n\nR$ 100.000,00 REALIZAR A TRADICIONAL \nCELEBRAÇÃO DE FIM DE ANO, \nATRAINDO PÚBLICO E \nFORTALECENDO",
+      "uid": "36f5796a38c30d4d"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/2906006/2026-12-28/72fe30efd6522fe5dfb6acc0b88a4cfc15c7e241.txt",
+      "titulo": "DOM Campo Formoso/BA 2026-12-28",
+      "objeto": "                             RESUMO DE EXTRATO DO CONTRATO\n\nINEXIGIBILIDADE Nº 138/2026 \nPROCESSO ADMINISTRATIVO - N° 955/2026.\nCONTRATO N° 488/2026\nCONTRATANTE – MUNICÍPIO DE CAMPO FORMOSO - BA\nCONTRATADA - AFRÂNIO DE OLIVEIRA CUSTÓDIO\nCNPJ nº 46.128.699/0001-70\nOBJETO –  CONTRATAÇÃO DE  ARTISTA  (ARMANDINHO E  OS  RUBIS  DA  PRINCESA)  EM SHOW \nMUSICAL  PARA  APRESENTAÇÃO  NOS  “REVEILLON  DE  LAGES  DOS  NEGROS”,  QUE \nREALIZAR-SE-Á NO POVOADO LAGE DOS NEGROS, ZONA RURAL, MUNICÍPIO DE CAMPO \nFORMOSO- BA, NO DIA 31 DE DEZEMBRO DE 2026\nVALOR – R$ 18.000,00 (Dezoito mil reais)\nDOTAÇÃO ORÇAMENTÁRIA:\nUnidade – 09.02 – Secretaria de Turismo, Cultura, Esporte e Lazer\nAtividade - 2.134 – Promoção",
+      "orgao": "Campo Formoso",
+      "cnpj_orgao": "",
+      "municipio": "Campo Formoso",
+      "uf": "BA",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-28",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/2906006/2026-12-28/72fe30efd6522fe5dfb6acc0b88a4cfc15c7e241.pdf",
+      "link_origem": "",
+      "score": 28,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "                             RESUMO DE EXTRATO DO CONTRATO\n\nINEXIGIBILIDADE Nº 138/2026 \nPROCESSO ADMINISTRATIVO - N° 955/2026.\nCONTRATO N° 488/2026\nCONTRATANTE – MUNICÍPIO DE CAMPO FORMOSO - BA\nCONTRATADA - AFRÂNIO DE OLIVEIRA CUSTÓDIO\nCNPJ nº 46.128.699/0001-70\nOBJETO –  CONTRATAÇÃO DE  ARTISTA  (ARMANDINHO E  OS  RUBIS  DA  PRINCESA)  EM SHOW \nMUSICAL  PARA  APRESENTAÇÃO  NOS  “REVEILLON  DE  LAGES  DOS  NEGROS”,  QUE \nREALIZAR-SE-Á NO POVOADO LAGE DOS NEGROS, ZONA RURAL, MUNICÍPIO DE CAMPO \nFORMOSO- BA, NO DIA 31 DE DEZEMBRO DE 2026\nVALOR – R$ 18.000,00 (Dezoito mil reais)\nDOTAÇÃO ORÇAMENTÁRIA:\nUnidade – 09.02 – Secretaria de Turismo, Cultura, Esporte e Lazer\nAtividade - 2.134 – Promoção",
+      "uid": "5a9a562dceff9847"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "08029275000160-1-000181/2026",
+      "titulo": "Inexigibilidade IN0172/2026",
+      "objeto": "NECESSIDADE DE CONTRATAÇÃO DE ESTABELECIMENTOS HOTELEIROS LOCALIZADOS NA REGIÃO METROPOLITANA DE ARACAJU/SE, DEVIDAMENTE REGULARIZADOS E APTOS À PRESTAÇÃO DE SERVIÇOS DE HOSPEDAGEM, INCLUINDO DIÁRIAS EM APARTAMENTOS INDIVIDUAIS, DUPLOS E DEMAIS CONFIGURAÇÕES DISPONÍVEIS, COM FORNECIMENTO DE SERVIÇOS E INFRAESTRUTURA NECESSÁRIOS AO ADEQUADO ACOLHIMENTO DOS HÓSPEDES, VISANDO ATENDER ÀS DEMANDAS INSTITUCIONAIS, ADMINISTRATIVAS, CULTURAIS E TURÍSTICAS DO MUNICÍPIO DE SÃO CRISTÓVÃO/SE, PARA ARTISTAS QUE SE APRESENTARÃO NO 41° FESTIVAL DE ARTES DE SÃO CRISTÓVÃO - FASC 2026, ENTRE OS DIAS 20/11/2026 A 23/11/2026, CENTRO HISTÓRICO, NESTE MUNICÍPIO, EM ATENDIMENTO ÀS NECESSIDADES DA ADMINISTRAÇÃO DIRETA E INDIRETA DO PODER EXECUTIVO DO MUNICÍPIO DE SÃO CRISTÓVÃO/SE, POR INTERMÉDIO DA FUNDAÇÃO MUNICIPAL DO PATRIMÔNIO E DA CULTURA “JOÃO BEBE ÁGUA” - FUMPAC, DECORRENTE DO PROCESSO Nº 2026.0016.000000765-3, POR INEXIGIBILIDADE, ASSIM DEFINIDO PELA LEI Nº 14.133/2021.",
+      "orgao": "FUNDACAO MUNICIPAL DE CULTURA E TURISMO JOAO BEBE AGUA",
+      "cnpj_orgao": "08029275000160",
+      "municipio": "São Cristóvão",
+      "uf": "SE",
+      "modalidade": "Inexigibilidade",
+      "amparo_legal": "Lei 14.133/2021, Art. 74, II Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública",
+      "valor_estimado": 19539.93,
+      "data_publicacao": "2026-12-28T12:51:28",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/08029275000160/1/000181/2026",
+      "link_origem": "https://compras.saocristovao.se.gov.br/publico/WKF.aspx?code=FUMPAC-IN0172/2026&validation=2133",
+      "score": 12,
+      "categoria": "INEXIGIBILIDADE_ART74",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bempresario exclusivo\\b"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "2e3fffd6d8576c20"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/3557006/2026-12-30/46b9aef5f21f3552510e2d050f043dbb768e720d.txt",
+      "titulo": "DOM Votorantim/SP 2026-12-30",
+      "objeto": "101.822,38Emenda Parlamentar nº 06 - Art. nº 05º - Vereadora Lucélia Matilde Ferrari - Produção do  documentário “Palm804.0148\n\n30.000,00Emenda Parlamentar nº 06 - Art. nº 06º - Vereadora Lucélia Matilde Ferrari - Modernização da infraestrutura804.0149\n\n15.000,00Emenda Parlamentar nº 10 - Art. nº 01º - Vereador Luciano Santos da Costa - Credenciamento de artistas de Vo804.0181\n\n130.000,00Emenda Parlamentar nº 12- Art. nº 02º - Vereador Fernando Ribeiro Fernandes -  Programa cultural gratuito de804.0216\n\nTotal da Fonte de Recursos 306.822,38\n\nTotal da Funcional Programática 1.216.530,66\n\nFuncional: SECULT - DESENVOLVIMENTO E FOMENTO AO TURÍSTICO23.695.0035.2.042\n\nEmendas Parlamentares Individuais",
+      "orgao": "Votorantim",
+      "cnpj_orgao": "",
+      "municipio": "Votorantim",
+      "uf": "SP",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-30",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/3557006/2026-12-30/46b9aef5f21f3552510e2d050f043dbb768e720d.pdf",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "CREDENCIAMENTO_ART79",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcredenciamento (de |para )?(artistas?|musicos?|bandas?|artistico|cultural|de grupos)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "101.822,38Emenda Parlamentar nº 06 - Art. nº 05º - Vereadora Lucélia Matilde Ferrari - Produção do  documentário “Palm804.0148\n\n30.000,00Emenda Parlamentar nº 06 - Art. nº 06º - Vereadora Lucélia Matilde Ferrari - Modernização da infraestrutura804.0149\n\n15.000,00Emenda Parlamentar nº 10 - Art. nº 01º - Vereador Luciano Santos da Costa - Credenciamento de artistas de Vo804.0181\n\n130.000,00Emenda Parlamentar nº 12- Art. nº 02º - Vereador Fernando Ribeiro Fernandes -  Programa cultural gratuito de804.0216\n\nTotal da Fonte de Recursos 306.822,38\n\nTotal da Funcional Programática 1.216.530,66\n\nFuncional: SECULT - DESENVOLVIMENTO E FOMENTO AO TURÍSTICO23.695.0035.2.042\n\nEmendas Parlamentares Individuais",
+      "uid": "f548477db7f8b0e8"
+    },
+    {
+      "fonte": "querido_diario",
+      "id_externo": "https://data.queridodiario.ok.org.br/2906006/2026-12-29/b2a1947de407b2da61e90a8cded13d3361a0c393.txt",
+      "titulo": "DOM Campo Formoso/BA 2026-12-29",
+      "objeto": "PRESTAÇÃO DE SERVIÇO EM SHOW\nMUSICAL PARA APRESENTAÇÃO NO EVENTO \"FESTEJO DE REVEILLON DE LAGE DOS NEGROS \".\n\nLotes\n\nLote 1\n\nMaterial ou Serviço:\n\nServiço\nCritério de Julgamento:\n\nNão se aplica\nTipo de Benefício:\n\nNão se aplica\nIncentivo Produtivo Básico:\n\nNÃO\n\nOrçamento Sigiloso:\n\nNÃO\nCategoria do Item:\n\nNão se aplica\n\nQuantidade:\n\n1,00\nUnidade de Medida:\n\nUND\nValor Unitário Estimado:\n\n18000\nValor Total:\n\n18.000,00\n\nAplicabilidade da Margem de Preferência Normal:\n\nNÃO\n\nAplicabilidade da Margem de Preferência Adicional:\n\nNÃO\n\nExigência de Conteúdo Nacional:\n\nNÃO\n\nObjeto/Descrição:\n\nCONTRATAÇÃO DA BANDA ARMANDINHO E OS RUBIS DA PRINCESA PARA APRESENTAÇÃO DE SHOW MUSICAL EM PALCO,\nCOM DURAÇÃO DE",
+      "orgao": "Campo Formoso",
+      "cnpj_orgao": "",
+      "municipio": "Campo Formoso",
+      "uf": "BA",
+      "modalidade": "",
+      "amparo_legal": "",
+      "valor_estimado": null,
+      "data_publicacao": "2026-12-29",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://data.queridodiario.ok.org.br/2906006/2026-12-29/b2a1947de407b2da61e90a8cded13d3361a0c393.pdf",
+      "link_origem": "",
+      "score": 40,
+      "categoria": "EVENTO_MUNICIPAL",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (musical|musicais|artistico|artisticos|de|com)\\b",
+          "\\bapresentacao de (show|banda|dupla|artista|cantor)",
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "PRESTAÇÃO DE SERVIÇO EM SHOW\nMUSICAL PARA APRESENTAÇÃO NO EVENTO \"FESTEJO DE REVEILLON DE LAGE DOS NEGROS \".\n\nLotes\n\nLote 1\n\nMaterial ou Serviço:\n\nServiço\nCritério de Julgamento:\n\nNão se aplica\nTipo de Benefício:\n\nNão se aplica\nIncentivo Produtivo Básico:\n\nNÃO\n\nOrçamento Sigiloso:\n\nNÃO\nCategoria do Item:\n\nNão se aplica\n\nQuantidade:\n\n1,00\nUnidade de Medida:\n\nUND\nValor Unitário Estimado:\n\n18000\nValor Total:\n\n18.000,00\n\nAplicabilidade da Margem de Preferência Normal:\n\nNÃO\n\nAplicabilidade da Margem de Preferência Adicional:\n\nNÃO\n\nExigência de Conteúdo Nacional:\n\nNÃO\n\nObjeto/Descrição:\n\nCONTRATAÇÃO DA BANDA ARMANDINHO E OS RUBIS DA PRINCESA PARA APRESENTAÇÃO DE SHOW MUSICAL EM PALCO,\nCOM DURAÇÃO DE",
+      "uid": "75d7b3fde3b949af"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "44494136000170-1-000450/2026",
+      "titulo": "Dispensa 2127/2026",
+      "objeto": "CONTRATAÇÃO DE SHOW- \"GRUPO DEU BOM\"- PARA COMPOR \"SHOW DA VIRADA\"- 31/12",
+      "orgao": "MUNICIPIO DE MARACAI",
+      "cnpj_orgao": "44494136000170",
+      "municipio": "Maracaí",
+      "uf": "SP",
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+      "valor_estimado": 3000.0,
+      "data_publicacao": "2026-12-28T12:14:01",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/44494136000170/1/000450/2026",
+      "link_origem": " http://138.122.40.102:8079/comprasedital/",
+      "score": 12,
+      "categoria": "DISPENSA",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bcontratac(ao|oes) (de |da |do )?(banda|artista|cantor|cantora|dupla|grupo musical|atracao|atracoes|show)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "70530b13e04281fc"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "93845519000151-1-000304/2026",
+      "titulo": "Dispensa 87/2026",
+      "objeto": "AQUISIÇÃO DE INDUMENTÁRIAS GAÚCHAS PARA A SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA DE PORTO MAUÁ/RS, DESTINADAS À UTILIZAÇÃO EM ATIVIDADES CULTURAIS, APRESENTAÇÕES ARTÍSTICAS E EVENTOS ESCOLARES, VISANDO À VALORIZAÇÃO DA CULTURA, DAS TRADIÇÕES E DA IDENTIDADE GAÚCHA",
+      "orgao": "MUNICIPIO DE PORTO MAUA",
+      "cnpj_orgao": "93845519000151",
+      "municipio": "Porto Mauá",
+      "uf": "RS",
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, III, a Dispensa de Licitação: não surgiram licitantes interessados ou não foram apresentadas propostas válidas",
+      "valor_estimado": 55062.7,
+      "data_publicacao": "2026-12-28T12:39:58",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/93845519000151/1/000304/2026",
+      "link_origem": "",
+      "score": 12,
+      "categoria": "DISPENSA",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bapresentac(ao|oes) (artistica|artisticas|musical|musicais|de banda)"
+        ],
+        "B": [],
+        "C": [],
+        "NEG": []
+      },
+      "trecho": "",
+      "uid": "518e0805ee566d92"
+    },
+    {
+      "fonte": "pncp",
+      "id_externo": "29116902000170-1-000101/2026",
+      "titulo": "Dispensa 210/2026",
+      "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A REALIZAÇÃO DE SHOW PIROTÉCNICO COM FOGOS EXCLUSIVAMENTE VISUAIS, CARACTERIZADOS POR EFEITOS DE LUZES E CORES, SEM EMISSÃO DE ESTAMPIDO SONORO, EM CONFORMIDADE COM A LEI MUNICIPAL N° 915/2022. OS SERVIÇOS SERÃO PRESTADOS DURANTE AS FESTIVIDADES DE RÉVEILLON 2026/2027, PROMOVIDAS PELO MUNICÍPIO DE SÃO JOÃO DA BARRA/RJ",
+      "orgao": "MUNICIPIO DE SAO JOAO DA BARRA",
+      "cnpj_orgao": "29116902000170",
+      "municipio": "São João da Barra",
+      "uf": "RJ",
+      "modalidade": "Dispensa",
+      "amparo_legal": "Lei 14.133/2021, Art. 75, II Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+      "valor_estimado": 64990.0,
+      "data_publicacao": "2026-12-28T12:24:41",
+      "data_abertura": "",
+      "data_limite": "",
+      "link": "https://pncp.gov.br/app/editais/29116902000170/1/000101/2026",
+      "link_origem": "",
+      "score": 10,
+      "categoria": "DISPENSA",
+      "genero_alvo": false,
+      "hits": {
+        "A": [
+          "\\bshow(s)? (pirotecnico|de fogos)"
+        ],
+        "B": [
+          "\\bfestividade(s)?\\b",
+          "\\bcarnaval\\b|\\breveillon\\b|\\bvirada do ano\\b"
+        ],
+        "C": [],
+        "NEG": [
+          "\\bfogos de artificio\\b|\\bpirotecnic\\w*\\b"
+        ]
+      },
+      "trecho": "",
+      "uid": "580a15ae60e0b970"
     }
   ]
 }
